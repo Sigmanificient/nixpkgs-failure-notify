@@ -63,6 +63,7 @@ id,name,system
 354475819,cc-switch-cli,aarch64-darwin
 355689053,cert-x-gen,aarch64-darwin
 354476334,check-sieve,aarch64-darwin
+355946732,cherry-studio,aarch64-darwin
 354476948,chickenPackages_5.chickenEggs.fusion-arrays,aarch64-darwin
 354477122,chickenPackages_5.chickenEggs.hypergiant,aarch64-darwin
 354477180,chickenPackages_5.chickenEggs.libyaml,aarch64-darwin
@@ -175,6 +176,7 @@ id,name,system
 354492082,gittyup,aarch64-linux
 354492089,gittyup,x86_64-linux
 355841929,glances,aarch64-linux
+355946920,glci,aarch64-linux
 354492670,gnat16Packages.gpr2,aarch64-darwin
 354492649,gnat16Packages.gpr2,aarch64-linux
 354492659,gnat16Packages.gpr2,x86_64-linux
@@ -200,7 +202,7 @@ id,name,system
 354497869,greenbone-feed-sync,aarch64-darwin
 355804178,grimmory,aarch64-linux
 354498478,guile-zstd,aarch64-darwin
-355657203,ha-mcp,aarch64-darwin
+355950040,ha-mcp,aarch64-darwin
 354498898,hashcash,aarch64-darwin
 354499114,haskellPackages.AppleScript,aarch64-darwin
 354499219,haskellPackages.ClasshSS,aarch64-darwin
@@ -1527,6 +1529,7 @@ id,name,system
 354530924,keifu,aarch64-linux
 354530921,keifu,x86_64-linux
 355804214,key,aarch64-darwin
+355947041,kftray,aarch64-linux
 355823951,kirocrew,aarch64-darwin
 354531310,kmonad,aarch64-darwin
 354531522,kodiPackages.plex-for-kodi,aarch64-darwin
@@ -1541,6 +1544,7 @@ id,name,system
 354532273,kvmtool,aarch64-linux
 354532348,ladybugdb,aarch64-darwin
 354532521,lazarus-qt6,aarch64-darwin
+355947084,leo-editor,aarch64-darwin
 354532886,leo-lang,aarch64-darwin
 354532916,lerna_6,aarch64-linux
 354533263,libcardiacarrest,aarch64-darwin
@@ -1906,6 +1910,7 @@ id,name,system
 354563480,pam_xdg,aarch64-linux
 355881229,paraview,aarch64-darwin
 354564015,partclone-utils,aarch64-darwin
+355947355,paseo-desktop,aarch64-darwin
 354564222,paxtest,aarch64-linux
 354564336,pdf-cli,aarch64-linux
 354564431,pdi,aarch64-linux
@@ -1964,11 +1969,14 @@ id,name,system
 354579861,portunus,aarch64-linux
 354579862,portunus,x86_64-linux
 354579953,postgresql15Packages.pg_duckdb,aarch64-darwin
+355947392,postgresql15Packages.pg_search,x86_64-linux
 354580071,postgresql15Packages.pointcloud,aarch64-darwin
 354580166,postgresql16Packages.pg_duckdb,aarch64-darwin
 354580369,postgresql17Packages.pg_duckdb,aarch64-darwin
+355947405,postgresql17Packages.pg_search,x86_64-linux
 354580480,postgresql17Packages.pointcloud,aarch64-darwin
 354580568,postgresql18Packages.pg_duckdb,aarch64-darwin
+355947427,postgresql18Packages.pg_search,x86_64-linux
 354580682,postgresql18Packages.pointcloud,aarch64-darwin
 354580736,postgresql19Packages.omnigres,aarch64-darwin
 354580735,postgresql19Packages.omnigres,aarch64-linux
@@ -1989,6 +1997,7 @@ id,name,system
 354580891,postgresql19Packages.temporal_tables,aarch64-linux
 354580893,postgresql19Packages.temporal_tables,x86_64-linux
 354580957,postgresqlPackages.pg_duckdb,aarch64-darwin
+355947474,postgresqlPackages.pg_search,x86_64-linux
 354581070,postgresqlPackages.pointcloud,aarch64-darwin
 354581252,powertabeditor,aarch64-darwin
 354581484,prmt,aarch64-darwin
@@ -2098,7 +2107,7 @@ id,name,system
 354592580,python313Packages.glueviz,aarch64-darwin
 354592584,python313Packages.glueviz,aarch64-linux
 354592579,python313Packages.glueviz,x86_64-linux
-355657412,python313Packages.ha-mcp,aarch64-darwin
+355950443,python313Packages.ha-mcp,aarch64-darwin
 354593534,python313Packages.hg-git,aarch64-darwin
 354593496,python313Packages.hg-git,aarch64-linux
 354593497,python313Packages.hg-git,x86_64-linux
@@ -2163,8 +2172,6 @@ id,name,system
 355700867,python313Packages.otcextensions,aarch64-darwin
 355700865,python313Packages.otcextensions,aarch64-linux
 355700861,python313Packages.otcextensions,x86_64-linux
-355827039,python313Packages.ouster-sdk,aarch64-linux
-355827042,python313Packages.ouster-sdk,x86_64-linux
 355790365,python313Packages.panphon,aarch64-darwin
 355790366,python313Packages.panphon,aarch64-linux
 355790367,python313Packages.panphon,x86_64-linux
@@ -2240,7 +2247,6 @@ id,name,system
 354611182,python313Packages.surepy,aarch64-darwin
 354611176,python313Packages.surepy,aarch64-linux
 354611179,python313Packages.surepy,x86_64-linux
-355881910,python313Packages.swh-storage,aarch64-linux
 354611265,python313Packages.swi-tools,aarch64-darwin
 354611266,python313Packages.swi-tools,aarch64-linux
 354611267,python313Packages.swi-tools,x86_64-linux
@@ -2355,7 +2361,7 @@ id,name,system
 354626486,python314Packages.glueviz,aarch64-linux
 354626482,python314Packages.glueviz,x86_64-linux
 354626855,python314Packages.grain,x86_64-linux
-355657492,python314Packages.ha-mcp,aarch64-darwin
+355950668,python314Packages.ha-mcp,aarch64-darwin
 354627399,python314Packages.hg-git,aarch64-darwin
 354627398,python314Packages.hg-git,aarch64-linux
 354627401,python314Packages.hg-git,x86_64-linux
@@ -2523,6 +2529,7 @@ id,name,system
 354651667,quill,aarch64-linux
 354651666,quill,x86_64-linux
 355790972,radar,aarch64-linux
+355947971,radioboat,aarch64-darwin
 354651959,rare-regex,aarch64-darwin
 354651962,rarezip,aarch64-darwin
 355843846,rayforge,aarch64-linux
@@ -2618,6 +2625,7 @@ id,name,system
 355791043,tailcat,x86_64-linux
 354665462,task-master-ai,aarch64-linux
 354665463,task-master-ai,x86_64-linux
+355948102,tauon,aarch64-darwin
 354665936,telemt,aarch64-linux
 354666007,televido,aarch64-linux
 354666020,televido,x86_64-linux
@@ -2717,6 +2725,7 @@ id,name,system
 354678998,vodozemac-bindings-cpp,aarch64-darwin
 354679049,vouch-proxy,aarch64-linux
 355690132,vpp,aarch64-linux
+355948232,webdav,x86_64-linux
 354681492,whale,aarch64-darwin
 355694931,whitesur-gtk-theme,aarch64-darwin
 354682024,wire-desktop,aarch64-darwin

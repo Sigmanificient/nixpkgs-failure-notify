@@ -42,6 +42,7 @@ cbmbasic,,,,354475779
 cc-switch-cli,,,,354475819
 cert-x-gen,,,,355689053
 check-sieve,,,,354476334
+cherry-studio,,,,355946732
 chickenPackages_5.chickenEggs.fusion-arrays,,,,354476948
 chickenPackages_5.chickenEggs.hypergiant,,,,354477122
 chickenPackages_5.chickenEggs.libyaml,,,,354477180
@@ -114,6 +115,7 @@ gitlab-release-cli,354491993,354491992,,354491991
 gitpulsar,354492057,354492054,,354492049
 gittyup,354492089,354492082,,354492085
 glances,,355841929,,
+glci,,355946920,,
 gnat16Packages.gpr2,354492659,354492649,,354492670
 gnatPackages.gpr2,354492719,354492710,,354492714
 gnudatalanguage,,355654378,,
@@ -128,7 +130,7 @@ grafx2,,,,354497681
 greenbone-feed-sync,,,,354497869
 grimmory,,355804178,,
 guile-zstd,,,,354498478
-ha-mcp,,,,355657203
+ha-mcp,,,,355950040
 hashcash,,,,354498898
 haskellPackages.AppleScript,,,,354499114
 haskellPackages.ClasshSS,354499221,354499220,,354499219
@@ -641,6 +643,7 @@ kdePackages.plasma-camera,354530509,354530508,,
 keeperrl,354530915,,,
 keifu,354530921,354530924,,354530920
 key,,,,355804214
+kftray,,355947041,,
 kirocrew,,,,355823951
 kmonad,,,,354531310
 kodiPackages.plex-for-kodi,,,,354531522
@@ -651,6 +654,7 @@ kuro,,,,355487056
 kvmtool,,354532273,,
 ladybugdb,,,,354532348
 lazarus-qt6,,,,354532521
+leo-editor,,,,355947084
 leo-lang,,,,354532886
 lerna_6,,354532916,,
 libcardiacarrest,,,,354533263
@@ -921,6 +925,7 @@ pam_gnupg,,,,354563463
 pam_xdg,,354563480,,354563478
 paraview,,,,355881229
 partclone-utils,,,,354564015
+paseo-desktop,,,,355947355
 paxtest,,354564222,,
 pdf-cli,,354564336,,
 pdi,354564432,354564431,,
@@ -960,11 +965,14 @@ pop-gtk-theme,,,,354579781
 porn-vault,,,,355843072
 portunus,354579862,354579861,,
 postgresql15Packages.pg_duckdb,,,,354579953
+postgresql15Packages.pg_search,355947392,,,
 postgresql15Packages.pointcloud,,,,354580071
 postgresql16Packages.pg_duckdb,,,,354580166
 postgresql17Packages.pg_duckdb,,,,354580369
+postgresql17Packages.pg_search,355947405,,,
 postgresql17Packages.pointcloud,,,,354580480
 postgresql18Packages.pg_duckdb,,,,354580568
+postgresql18Packages.pg_search,355947427,,,
 postgresql18Packages.pointcloud,,,,354580682
 postgresql19Packages.omnigres,354580737,354580735,,354580736
 postgresql19Packages.pg_duckdb,354580765,354580763,,354580762
@@ -974,6 +982,7 @@ postgresql19Packages.pg_similarity,354580807,354580805,,354580802
 postgresql19Packages.pgx_ulid,355947459,355947452,,
 postgresql19Packages.temporal_tables,354580893,354580891,,354580892
 postgresqlPackages.pg_duckdb,,,,354580957
+postgresqlPackages.pg_search,355947474,,,
 postgresqlPackages.pointcloud,,,,354581070
 powertabeditor,,,,354581252
 prmt,,,,354581484
@@ -1033,7 +1042,7 @@ python313Packages.gdb-pt-dump,354592216,354592217,,354592215
 python313Packages.gdcm,355881636,355881638,,355881637
 python313Packages.gdsfactory,,,,355843199
 python313Packages.glueviz,354592579,354592584,,354592580
-python313Packages.ha-mcp,,,,355657412
+python313Packages.ha-mcp,,,,355950443
 python313Packages.hg-git,354593497,354593496,,354593534
 python313Packages.hydrogram,354594447,354594462,,354594445
 python313Packages.i3ipc,,,,355494238
@@ -1065,7 +1074,6 @@ python313Packages.opentelemetry-instrumentation-botocore,354601016,354601012,,35
 python313Packages.optiland,,355881789,,355881797
 python313Packages.osqp,,,,355694263
 python313Packages.otcextensions,355700861,355700865,,355700867
-python313Packages.ouster-sdk,355827042,355827039,,
 python313Packages.panphon,355790367,355790366,,355790365
 python313Packages.peewee-migrate_1,354601820,354601815,,354601821
 python313Packages.pex-entysec,354601938,354601940,,
@@ -1105,7 +1113,6 @@ python313Packages.sphinx-mdinclude,354610349,354610344,,354610346
 python313Packages.stp,,,,355489945
 python313Packages.subarulink,354611098,354611099,,354611096
 python313Packages.surepy,354611179,354611176,,354611182
-python313Packages.swh-storage,,355881910,,
 python313Packages.swi-tools,354611267,354611266,,354611265
 python313Packages.tcxparser,354611467,354611458,,354611459
 python313Packages.temporalio,355881918,355881920,,355881919
@@ -1164,7 +1171,7 @@ python314Packages.gdb-pt-dump,354626129,354626128,,354626130
 python314Packages.gdcm,355882083,355882085,,355882084
 python314Packages.glueviz,354626482,354626486,,354626481
 python314Packages.grain,354626855,,,
-python314Packages.ha-mcp,,,,355657492
+python314Packages.ha-mcp,,,,355950668
 python314Packages.hg-git,354627401,354627398,,354627399
 python314Packages.hydrogram,354628355,354628348,,354628358
 python314Packages.i3ipc,,,,355494425
@@ -1252,6 +1259,7 @@ qui,,354849019,,354849017
 quickwit,355490486,355490484,,355490485
 quill,354651666,354651667,,
 radar,,355790972,,
+radioboat,,,,355947971
 rare-regex,,,,354651959
 rarezip,,,,354651962
 rayforge,355843847,355843846,,
@@ -1317,6 +1325,7 @@ syzkaller,,,,354665153
 tagainijisho,354665223,354665224,,
 tailcat,355791043,,,
 task-master-ai,354665463,354665462,,
+tauon,,,,355948102
 telemt,,354665936,,
 televido,354666020,354666007,,
 terminal-space-program,355844071,355844056,,
@@ -1387,6 +1396,7 @@ virt-manager,,,,355882555
 vodozemac-bindings-cpp,,,,354678998
 vouch-proxy,,354679049,,
 vpp,,355690132,,
+webdav,355948232,,,
 whale,,,,354681492
 whitesur-gtk-theme,,,,355694931
 wire-desktop,,,,354682024
