@@ -1,15 +1,11 @@
 id,status,name,system
-356280689,D,aerc,x86_64-linux
-356280680,D,afew,x86_64-linux
 356280816,D,agentic-radar,x86_64-linux
 356281122,D,albyhub,x86_64-linux
-356281171,D,alot,x86_64-linux
 356281259,F,amnezia-vpn-bin,x86_64-linux
 356379327,F,anytype-cli,x86_64-linux
 356281439,F,apacheHttpdPackages.mod_tile,x86_64-linux
 356281438,F,apacheHttpdPackages_2_4.mod_tile,x86_64-linux
 356281553,D,archivy,x86_64-linux
-356281849,D,astroid,x86_64-linux
 356281966,F,aurral,x86_64-linux
 356281996,F,avalanchego,x86_64-linux
 356282078,F,ax25-tools,x86_64-linux
@@ -34,13 +30,9 @@ id,status,name,system
 356285025,F,chirpstack-rest-api,x86_64-linux
 356285213,D,cline,x86_64-linux
 356285283,D,clojure-mcp-light,x86_64-linux
-356285490,D,coccinelle,x86_64-linux
 356285395,O,code-server,x86_64-linux
-356286079,D,cvehound,x86_64-linux
 356286193,F,dartsim,x86_64-linux
 356286243,F,dbqn-native,x86_64-linux
-356286476,D,devpi-client,x86_64-linux
-356286472,D,devpi-server,x86_64-linux
 356286501,F,dhall-docs,x86_64-linux
 356286558,F,digibyte,x86_64-linux
 356286576,F,directfb,x86_64-linux
@@ -58,7 +50,6 @@ id,status,name,system
 356288164,F,fedimint,x86_64-linux
 356288747,F,foxotron,x86_64-linux
 356289569,F,ghidra-extensions.ghidra-firmware-utils,x86_64-linux
-356289554,F,ghidra-extensions.gnudisassembler,x86_64-linux
 356289501,D,ghost,x86_64-linux
 356289548,F,gimme-aws-creds,x86_64-linux
 356289601,F,git-chain,x86_64-linux
@@ -471,7 +462,6 @@ id,status,name,system
 356297836,F,haskellPackages.nix-lang,x86_64-linux
 356297851,D,haskellPackages.notifications-tray-icon,x86_64-linux
 356297854,F,haskellPackages.notion-client,x86_64-linux
-356297848,D,haskellPackages.notmuch,x86_64-linux
 356297849,F,haskellPackages.nova-net,x86_64-linux
 356297862,F,haskellPackages.num-non-negative,x86_64-linux
 356297874,F,haskellPackages.numbered-semigroups,x86_64-linux
@@ -806,7 +796,6 @@ id,status,name,system
 356305248,F,libnop,x86_64-linux
 356305593,F,libsForQt5.qtmpris,x86_64-linux
 356305655,F,libserdes,x86_64-linux
-356305969,D,lieer,x86_64-linux
 356306122,F,linuxKernel.packages.linux_6_1.batman_adv,x86_64-linux
 356306112,F,linuxKernel.packages.linux_6_1.chipsec,x86_64-linux
 356306114,D,linuxKernel.packages.linux_6_1.drbd,x86_64-linux
@@ -940,7 +929,6 @@ id,status,name,system
 356398746,F,linuxPackages_zen.system76-acpi,x86_64-linux
 356398758,F,linuxPackages_zen.tsme-test,x86_64-linux
 356398764,F,linuxPackages_zen.vmm_clock,x86_64-linux
-356308117,F,livepeer,x86_64-linux
 356308148,F,lixPackageSets.git.nix-serve-ng,x86_64-linux
 356308231,F,lixPackageSets.lix_2_96.nix-serve-ng,x86_64-linux
 356308670,F,lixStatic,x86_64-linux
@@ -948,22 +936,18 @@ id,status,name,system
 356308607,D,localproxy,x86_64-linux
 356310348,D,macs2,x86_64-linux
 356310571,F,mdbook-pandoc,x86_64-linux
-356310657,D,meli,x86_64-linux
 356310819,F,migrate,x86_64-linux
 356310824,F,millipixels,x86_64-linux
 356311011,F,mlton20130715,x86_64-linux
 356311184,F,mopidy-spotify,x86_64-linux
 356311197,F,mopidyPackages.mopidy-spotify,x86_64-linux
 356311252,F,mouseless,x86_64-linux
-356311483,D,muchsync,x86_64-linux
-356311513,D,mujmap,x86_64-linux
 356311583,F,mvnd,x86_64-linux
 356401742,F,mycli,x86_64-linux
 356311604,F,mypaint,x86_64-linux
 356311776,F,nam-shub-of-enki,x86_64-linux
 356311673,F,nano-wallet,x86_64-linux
 356311780,D,neil,x86_64-linux
-356311805,D,neomutt,x86_64-linux
 356311991,D,netbsd.libcurses,x86_64-linux
 356312006,D,netbsd.libedit,x86_64-linux
 356311986,F,netbsd.libterminfo,x86_64-linux
@@ -976,10 +960,6 @@ id,status,name,system
 356312294,F,nixops_unstablePlugins.nixops-vbox,x86_64-linux
 356312296,F,nixops_unstablePlugins.nixopsvbox,x86_64-linux
 356312333,D,nixops_unstable_full,x86_64-linux
-356312606,D,notifymuch,x86_64-linux
-356312608,D,notmuch-addrlookup,x86_64-linux
-356312619,D,notmuch-mailmover,x86_64-linux
-356312605,F,notmuch,x86_64-linux
 356312764,F,numr,x86_64-linux
 356312863,D,nzportable,x86_64-linux
 356312896,F,obitools3,x86_64-linux
@@ -1048,9 +1028,6 @@ id,status,name,system
 356325862,D,python313Packages.dicom2nifti,x86_64-linux
 356325879,F,python313Packages.disnake,x86_64-linux
 356414451,D,python313Packages.distrax,x86_64-linux
-356325993,D,python313Packages.django-bootstrap4,x86_64-linux
-356325971,D,python313Packages.django-bootstrap5,x86_64-linux
-356326223,D,python313Packages.drf-extra-fields,x86_64-linux
 356326259,F,python313Packages.duecredit,x86_64-linux
 356326395,F,python313Packages.emborg,x86_64-linux
 356326405,D,python313Packages.enamlx,x86_64-linux
@@ -1080,8 +1057,6 @@ id,status,name,system
 356417591,D,python313Packages.multiscale-spatial-image,x86_64-linux
 356418097,D,python313Packages.ngff-zarr,x86_64-linux
 356329600,F,python313Packages.nglview,x86_64-linux
-356329685,D,python313Packages.notmuch,x86_64-linux
-356329675,D,python313Packages.notmuch2,x86_64-linux
 356329690,F,python313Packages.nuclear,x86_64-linux
 356329767,F,python313Packages.numba-scipy,x86_64-linux
 356329873,D,python313Packages.openai-agents,x86_64-linux
@@ -1147,8 +1122,7 @@ id,status,name,system
 356337234,F,python314Packages.datashader,x86_64-linux
 356337593,F,python314Packages.dedupe,x86_64-linux
 356337367,D,python314Packages.devpi-ldap,x86_64-linux
-356337347,F,python314Packages.devpi-server,x86_64-linux
-356337356,D,python314Packages.devpi-web,x86_64-linux
+356337356,F,python314Packages.devpi-web,x86_64-linux
 356337421,D,python314Packages.dicom2nifti,x86_64-linux
 356337402,F,python314Packages.disnake,x86_64-linux
 356337780,F,python314Packages.duecredit,x86_64-linux
@@ -1179,8 +1153,6 @@ id,status,name,system
 356429031,D,python314Packages.multiscale-spatial-image,x86_64-linux
 356429515,D,python314Packages.ngff-zarr,x86_64-linux
 356341117,F,python314Packages.nglview,x86_64-linux
-356341176,D,python314Packages.notmuch,x86_64-linux
-356341174,D,python314Packages.notmuch2,x86_64-linux
 356341300,F,python314Packages.nuclear,x86_64-linux
 356341226,F,python314Packages.numba-scipy,x86_64-linux
 356341348,D,python314Packages.openai-agents,x86_64-linux
@@ -1258,7 +1230,6 @@ id,status,name,system
 356350769,D,skytemple,x86_64-linux
 356350933,F,snagboot,x86_64-linux
 356350947,F,snowflake,x86_64-linux
-356351008,F,solanum,x86_64-linux
 356351170,F,speech-tools,x86_64-linux
 356351312,F,sqlpage,x86_64-linux
 356351364,F,sshguard,x86_64-linux
@@ -1267,7 +1238,6 @@ id,status,name,system
 356351440,F,stardust-xr-server,x86_64-linux
 356351935,F,syncthingtray-minimal,x86_64-linux
 356351944,F,syncthingtray,x86_64-linux
-356352011,F,tabularis,x86_64-linux
 356352034,D,taffybar,x86_64-linux
 356352024,F,tagainijisho,x86_64-linux
 356352104,F,task-master-ai,x86_64-linux
@@ -1289,14 +1259,10 @@ id,status,name,system
 356354127,F,tests.home-assistant-components.system_bridge,x86_64-linux
 356354246,F,tests.home-assistant-components.victron_ble,x86_64-linux
 356354377,O,tests.lake.weak-minimax,x86_64-linux
-356354380,D,tests.makeHardcodeGsettingsPatch.basic,x86_64-linux
-356354370,D,tests.makeHardcodeGsettingsPatch.existsFn,x86_64-linux
-356354371,D,tests.makeHardcodeGsettingsPatch.patches,x86_64-linux
 356354754,D,tests.writers.bin.babashka,x86_64-linux
 356354777,D,tests.writers.simple.babashka,x86_64-linux
 356354800,D,tests.writers.wrapping.babashka-bin,x86_64-linux
 356354795,D,tests.writers.wrapping.babashka,x86_64-linux
-356354910,F,tgrep,x86_64-linux
 356355107,D,tlaps,x86_64-linux
 356355231,O,tokenspeed-triton-llvm,x86_64-linux
 356355423,F,transmission_4-qt,x86_64-linux
@@ -1312,7 +1278,6 @@ id,status,name,system
 356358254,F,wiredtiger,x86_64-linux
 356358449,F,world-wall-clock,x86_64-linux
 356358865,O,xla,x86_64-linux
-356359098,F,xyce-parallel,x86_64-linux
 356359104,F,yap,x86_64-linux
 356359346,F,zabbix-cli,x86_64-linux
 356359378,F,zat,x86_64-linux
@@ -1557,6 +1522,7 @@ id,status,name,system
 356280663,S,aemu,x86_64-linux
 247242307,S,aeolus-stops,x86_64-linux
 356280669,S,aeolus,x86_64-linux
+356280689,S,aerc,x86_64-linux
 356280667,S,aerion-creds,x86_64-linux
 356280755,S,aerion,x86_64-linux
 356280668,S,aerogramme,x86_64-linux
@@ -1570,6 +1536,7 @@ id,status,name,system
 356280679,S,aether-lv2,x86_64-linux
 356280677,S,aewan,x86_64-linux
 356280678,S,afetch,x86_64-linux
+356280680,S,afew,x86_64-linux
 356280701,S,affine-bin,x86_64-linux
 356280700,S,affine,x86_64-linux
 356280682,S,afflib,x86_64-linux
@@ -2044,6 +2011,7 @@ id,status,name,system
 356281205,S,almo,x86_64-linux
 356281153,S,almonds,x86_64-linux
 356281158,S,alock,x86_64-linux
+356281171,S,alot,x86_64-linux
 356281156,S,alp,x86_64-linux
 356281159,S,alpaca-proxy,x86_64-linux
 356379189,S,alpaca,x86_64-linux
@@ -2709,6 +2677,7 @@ id,status,name,system
 356281828,S,asterisk_23,x86_64-linux
 356281831,S,astral,x86_64-linux
 356281843,S,astro-language-server,x86_64-linux
+356281849,S,astroid,x86_64-linux
 356281829,S,astrolabe-generator,x86_64-linux
 356281842,S,astrolog,x86_64-linux
 356281832,S,astromenace,x86_64-linux
@@ -3616,6 +3585,7 @@ id,status,name,system
 356282749,S,bencher-cli,x86_64-linux
 356282755,S,benchexec,x86_64-linux
 356282748,S,bencodetools,x86_64-linux
+356282751,S,bend,x86_64-linux
 356282750,S,bend2,x86_64-linux
 356282756,S,bendsql,x86_64-linux
 356282763,S,beneath-a-steel-sky,x86_64-linux
@@ -3813,6 +3783,7 @@ id,status,name,system
 356282969,S,blink-qt,x86_64-linux
 356282945,S,blink,x86_64-linux
 356282951,S,blink1-tool,x86_64-linux
+356380647,S,blint,x86_64-linux
 356282950,S,blis,x86_64-linux
 356282955,S,blisp,x86_64-linux
 356282959,S,bliss,x86_64-linux
@@ -6223,6 +6194,7 @@ id,status,name,system
 356285375,S,coc-wxml,x86_64-linux
 356285380,S,coc-yaml,x86_64-linux
 356285374,S,coc-yank,x86_64-linux
+356285490,S,coccinelle,x86_64-linux
 356285370,S,cockatrice,x86_64-linux
 356285372,S,cockpit-dockermanager,x86_64-linux
 356285388,S,cockpit-files,x86_64-linux
@@ -6925,6 +6897,7 @@ id,status,name,system
 356383210,S,cve-bin-tool,x86_64-linux
 356286078,S,cve-prioritizer,x86_64-linux
 356286083,S,cve,x86_64-linux
+356286079,S,cvehound,x86_64-linux
 356286075,S,cvise,x86_64-linux
 356286086,S,cvs-fast-export,x86_64-linux
 356286076,S,cvs,x86_64-linux
@@ -7283,6 +7256,8 @@ id,status,name,system
 356286435,S,devilspie2,x86_64-linux
 356286463,S,devmode,x86_64-linux
 356286441,S,devour,x86_64-linux
+356286476,S,devpi-client,x86_64-linux
+356286472,S,devpi-server,x86_64-linux
 356286444,S,devpod-desktop,x86_64-linux
 356286439,S,devpod,x86_64-linux
 356286443,S,devspace,x86_64-linux
@@ -10306,6 +10281,7 @@ id,status,name,system
 356289591,S,ghidra-extensions.ghidra-golanganalyzerextension,x86_64-linux
 356289492,S,ghidra-extensions.ghidralib,x86_64-linux
 356289494,S,ghidra-extensions.ghidraninja-ghidra-scripts,x86_64-linux
+356289554,S,ghidra-extensions.gnudisassembler,x86_64-linux
 356289785,S,ghidra-extensions.kaiju,x86_64-linux
 356289555,S,ghidra-extensions.lightkeeper,x86_64-linux
 356289559,S,ghidra-extensions.machinelearning,x86_64-linux
@@ -18245,6 +18221,7 @@ id,status,name,system
 356297898,S,haskellPackages.normalize,x86_64-linux
 356297871,S,haskellPackages.not-in-base,x86_64-linux
 356297845,S,haskellPackages.nothunks,x86_64-linux
+356297848,S,haskellPackages.notmuch,x86_64-linux
 356297850,S,haskellPackages.nowdoc,x86_64-linux
 356297881,S,haskellPackages.np-extras,x86_64-linux
 356297853,S,haskellPackages.nqe,x86_64-linux
@@ -26022,6 +25999,7 @@ id,status,name,system
 356305958,S,lichess-external-engine,x86_64-linux
 356306154,S,lidarr,x86_64-linux
 356305961,S,lie,x86_64-linux
+356305969,S,lieer,x86_64-linux
 356305963,S,lief,x86_64-linux
 356305964,S,lifecycled,x86_64-linux
 356305986,S,lifelines,x86_64-linux
@@ -28041,6 +28019,7 @@ id,status,name,system
 356308127,S,livekit-ingress,x86_64-linux
 356308219,S,livekit-libwebrtc,x86_64-linux
 356308113,S,livekit,x86_64-linux
+356308117,S,livepeer,x86_64-linux
 356308126,S,livi,x86_64-linux
 356308128,S,lix-diff,x86_64-linux
 356308119,S,lix,x86_64-linux
@@ -30564,6 +30543,7 @@ id,status,name,system
 356401056,S,meles,x86_64-linux
 356310646,S,melete,x86_64-linux
 356310650,S,meletrix-udev-rules,x86_64-linux
+356310657,S,meli,x86_64-linux
 356310660,S,melmatcheq-lv2,x86_64-linux
 356310665,S,melodeon,x86_64-linux
 356310681,S,melody,x86_64-linux
@@ -31464,6 +31444,7 @@ id,status,name,system
 356311473,S,mu-repo,x86_64-linux
 356311472,S,mu,x86_64-linux
 356311474,S,mubeng,x86_64-linux
+356311483,S,muchsync,x86_64-linux
 356312861,S,mucommander,x86_64-linux
 356311491,S,mud,x86_64-linux
 356311490,S,mudlet,x86_64-linux
@@ -31472,6 +31453,7 @@ id,status,name,system
 356311493,S,muffet,x86_64-linux
 356311482,S,muffin,x86_64-linux
 356311497,S,muffon,x86_64-linux
+356311513,S,mujmap,x86_64-linux
 356311487,S,mujoco,x86_64-linux
 356311486,S,mujs,x86_64-linux
 356311500,S,mullvad-browser,x86_64-linux
@@ -31778,6 +31760,7 @@ id,status,name,system
 356311829,S,neocities,x86_64-linux
 356311796,S,neocmakelsp,x86_64-linux
 356311795,S,neohtop,x86_64-linux
+356311805,S,neomutt,x86_64-linux
 356311797,S,neon,x86_64-linux
 356311832,S,neonmodem,x86_64-linux
 356311800,S,neosay,x86_64-linux
@@ -32574,10 +32557,14 @@ id,status,name,system
 356312607,S,notify-desktop,x86_64-linux
 356312604,S,notify-osd,x86_64-linux
 356312602,S,notify,x86_64-linux
+356312606,S,notifymuch,x86_64-linux
 356312630,S,notion-electron,x86_64-linux
 356312609,S,notion,x86_64-linux
+356312608,S,notmuch-addrlookup,x86_64-linux
 356312621,S,notmuch-bower,x86_64-linux
+356312619,S,notmuch-mailmover,x86_64-linux
 356312636,S,notmuch-mutt,x86_64-linux
+356312605,S,notmuch,x86_64-linux
 356312624,S,noto-fonts-cjk-sans-static,x86_64-linux
 356312611,S,noto-fonts-cjk-sans,x86_64-linux
 356312622,S,noto-fonts-cjk-serif-static,x86_64-linux
@@ -36874,6 +36861,7 @@ id,status,name,system
 356316928,S,pdepend,x86_64-linux
 356316927,S,pdf-cli,x86_64-linux
 356316968,S,pdf-mcp,x86_64-linux
+356316943,S,pdf-oxide,x86_64-linux
 356316937,S,pdf-parser,x86_64-linux
 356316930,S,pdf-sign,x86_64-linux
 356316959,S,pdf2odt,x86_64-linux
@@ -44764,7 +44752,11 @@ id,status,name,system
 356325172,S,python313Packages.cddlparser,x86_64-linux
 356325176,S,python313Packages.cec,x86_64-linux
 356325174,S,python313Packages.cel-python,x86_64-linux
+356413712,S,python313Packages.celery-batches,x86_64-linux
+356413693,S,python313Packages.celery-redbeat,x86_64-linux
+356413695,S,python313Packages.celery-singleton,x86_64-linux
 356325185,S,python313Packages.celery-types,x86_64-linux
+356413692,S,python313Packages.celery,x86_64-linux
 356325188,S,python313Packages.cement,x86_64-linux
 356325208,S,python313Packages.cemm,x86_64-linux
 356325181,S,python313Packages.censys,x86_64-linux
@@ -45215,6 +45207,7 @@ id,status,name,system
 356325632,S,python313Packages.cxxfilt,x86_64-linux
 356325633,S,python313Packages.cxxheaderparser,x86_64-linux
 356325678,S,python313Packages.cybox,x86_64-linux
+356325642,S,python313Packages.cyclebane,x86_64-linux
 356325636,S,python313Packages.cycler,x86_64-linux
 356325644,S,python313Packages.cyclonedds,x86_64-linux
 356325638,S,python313Packages.cyclonedx-python-lib,x86_64-linux
@@ -45507,10 +45500,15 @@ id,status,name,system
 356325974,S,python313Packages.django-autoslug,x86_64-linux
 356325935,S,python313Packages.django-axes,x86_64-linux
 356325944,S,python313Packages.django-bootstrap3,x86_64-linux
+356325993,S,python313Packages.django-bootstrap4,x86_64-linux
+356325971,S,python313Packages.django-bootstrap5,x86_64-linux
 356325939,S,python313Packages.django-cachalot,x86_64-linux
 356325940,S,python313Packages.django-cache-memoize,x86_64-linux
 356325941,S,python313Packages.django-cache-url,x86_64-linux
 356325943,S,python313Packages.django-cacheops,x86_64-linux
+356414452,S,python313Packages.django-celery-beat,x86_64-linux
+356414465,S,python313Packages.django-celery-email,x86_64-linux
+356414491,S,python313Packages.django-celery-results,x86_64-linux
 356325957,S,python313Packages.django-choices-field,x86_64-linux
 356325951,S,python313Packages.django-classy-tags,x86_64-linux
 356325948,S,python313Packages.django-cleanup,x86_64-linux
@@ -45539,11 +45537,13 @@ id,status,name,system
 356325980,S,python313Packages.django-extended-makemessages,x86_64-linux
 356325986,S,python313Packages.django-extensions,x86_64-linux
 356326027,S,python313Packages.django-filer,x86_64-linux
+356414488,S,python313Packages.django-filingcabinet,x86_64-linux
 356325975,S,python313Packages.django-filter,x86_64-linux
 356325985,S,python313Packages.django-flags,x86_64-linux
 356326002,S,python313Packages.django-formset-js-improved,x86_64-linux
 356325978,S,python313Packages.django-formtools,x86_64-linux
 356325995,S,python313Packages.django-fsm-2,x86_64-linux
+356414486,S,python313Packages.django-google-analytics-app,x86_64-linux
 356326021,S,python313Packages.django-graphiql-debug-toolbar,x86_64-linux
 356325988,S,python313Packages.django-gravatar2,x86_64-linux
 356325983,S,python313Packages.django-guardian,x86_64-linux
@@ -45561,6 +45561,7 @@ id,status,name,system
 356326017,S,python313Packages.django-js-asset,x86_64-linux
 356325996,S,python313Packages.django-js-reverse,x86_64-linux
 356325997,S,python313Packages.django-json-widget,x86_64-linux
+356414507,S,python313Packages.django-lasuite,x86_64-linux
 356326000,S,python313Packages.django-leaflet,x86_64-linux
 356326011,S,python313Packages.django-libsass,x86_64-linux
 356326026,S,python313Packages.django-localflavor,x86_64-linux
@@ -45612,6 +45613,7 @@ id,status,name,system
 356326062,S,python313Packages.django-q2,x86_64-linux
 356326048,S,python313Packages.django-querytagger,x86_64-linux
 356326068,S,python313Packages.django-ranged-response,x86_64-linux
+356414557,S,python313Packages.django-raster,x86_64-linux
 356326071,S,python313Packages.django-ratelimit,x86_64-linux
 356326053,S,python313Packages.django-recurrence,x86_64-linux
 356326055,S,python313Packages.django-redis,x86_64-linux
@@ -45640,6 +45642,7 @@ id,status,name,system
 356326078,S,python313Packages.django-statici18n,x86_64-linux
 356326102,S,python313Packages.django-stdimage,x86_64-linux
 356326117,S,python313Packages.django-storages,x86_64-linux
+356414593,S,python313Packages.django-structlog,x86_64-linux
 356326082,S,python313Packages.django-stubs-ext,x86_64-linux
 356326081,S,python313Packages.django-stubs,x86_64-linux
 356326086,S,python313Packages.django-tables2,x86_64-linux
@@ -45685,6 +45688,7 @@ id,status,name,system
 356326122,S,python313Packages.djangorestframework-simplejwt,x86_64-linux
 356326165,S,python313Packages.djangorestframework-stubs,x86_64-linux
 356326114,S,python313Packages.djangorestframework,x86_64-linux
+356414652,S,python313Packages.djmail,x86_64-linux
 356326204,S,python313Packages.djoser,x86_64-linux
 356326147,S,python313Packages.djvulibre-python,x86_64-linux
 356326127,S,python313Packages.dkimpy,x86_64-linux
@@ -45779,6 +45783,7 @@ id,status,name,system
 356326233,S,python313Packages.drawilleplot,x86_64-linux
 356326257,S,python313Packages.drawsvg,x86_64-linux
 356326220,S,python313Packages.dremel3dpy,x86_64-linux
+356326223,S,python313Packages.drf-extra-fields,x86_64-linux
 356326234,S,python313Packages.drf-flex-fields,x86_64-linux
 356326222,S,python313Packages.drf-jwt,x86_64-linux
 356326224,S,python313Packages.drf-nested-routers,x86_64-linux
@@ -45829,6 +45834,7 @@ id,status,name,system
 356326271,S,python313Packages.dvc-azure,x86_64-linux
 356326293,S,python313Packages.dvc-data,x86_64-linux
 356326282,S,python313Packages.dvc-gs,x86_64-linux
+356414789,S,python313Packages.dvc-hdfs,x86_64-linux
 356326290,S,python313Packages.dvc-http,x86_64-linux
 356326276,S,python313Packages.dvc-objects,x86_64-linux
 356326281,S,python313Packages.dvc-oss,x86_64-linux
@@ -45836,8 +45842,11 @@ id,status,name,system
 356326307,S,python313Packages.dvc-s3,x86_64-linux
 356326284,S,python313Packages.dvc-ssh,x86_64-linux
 356414786,S,python313Packages.dvc-studio-client,x86_64-linux
+356414788,S,python313Packages.dvc-task,x86_64-linux
 356326304,S,python313Packages.dvc-webdav,x86_64-linux
 356326285,S,python313Packages.dvc-webhdfs,x86_64-linux
+356414787,S,python313Packages.dvc,x86_64-linux
+356414799,S,python313Packages.dvclive,x86_64-linux
 356326286,S,python313Packages.dwdwfsapi,x86_64-linux
 356326292,S,python313Packages.dyn,x86_64-linux
 356414803,S,python313Packages.dynaconf,x86_64-linux
@@ -46313,6 +46322,7 @@ id,status,name,system
 356326775,S,python313Packages.floret,x86_64-linux
 356326778,S,python313Packages.flow-it-api,x86_64-linux
 356326769,S,python313Packages.flow-record,x86_64-linux
+356415295,S,python313Packages.flower,x86_64-linux
 356326806,S,python313Packages.flowlogs-reader,x86_64-linux
 356326835,S,python313Packages.flowmc,x86_64-linux
 356326774,S,python313Packages.fluent-logger,x86_64-linux
@@ -47586,6 +47596,8 @@ id,status,name,system
 356328062,S,python313Packages.junit2html,x86_64-linux
 356328053,S,python313Packages.junitparser,x86_64-linux
 356328096,S,python313Packages.junos-eznc,x86_64-linux
+356416594,S,python313Packages.jupysql-plugin,x86_64-linux
+356416595,S,python313Packages.jupysql,x86_64-linux
 356328080,S,python313Packages.jupyter-book,x86_64-linux
 356328057,S,python313Packages.jupyter-builder,x86_64-linux
 356328102,S,python313Packages.jupyter-c-kernel,x86_64-linux
@@ -47723,6 +47735,7 @@ id,status,name,system
 356328194,S,python313Packages.knx-telegram-store,x86_64-linux
 356328193,S,python313Packages.koji,x86_64-linux
 356416723,S,python313Packages.kokoro,x86_64-linux
+356416691,S,python313Packages.kombu,x86_64-linux
 356328213,S,python313Packages.kopf,x86_64-linux
 356328203,S,python313Packages.korean-lunar-calendar,x86_64-linux
 356328199,S,python313Packages.kornia-rs,x86_64-linux
@@ -48465,6 +48478,7 @@ id,status,name,system
 356328950,S,python313Packages.mlx,x86_64-linux
 356328954,S,python313Packages.mlxtend,x86_64-linux
 356328952,S,python313Packages.mmcif-pdbx,x86_64-linux
+356417461,S,python313Packages.mmengine,x86_64-linux
 356328955,S,python313Packages.mmh3,x86_64-linux
 356328956,S,python313Packages.mmtf-python,x86_64-linux
 356328998,S,python313Packages.mne,x86_64-linux
@@ -49000,6 +49014,7 @@ id,status,name,system
 356329490,S,python313Packages.naked,x86_64-linux
 356329492,S,python313Packages.name-that-hash,x86_64-linux
 356329517,S,python313Packages.namedlist,x86_64-linux
+356418026,S,python313Packages.nameko,x86_64-linux
 356329514,S,python313Packages.nameparser,x86_64-linux
 356329507,S,python313Packages.names,x86_64-linux
 356329496,S,python313Packages.namex,x86_64-linux
@@ -49176,6 +49191,8 @@ id,status,name,system
 356329671,S,python313Packages.notify-py,x86_64-linux
 356329670,S,python313Packages.notify2,x86_64-linux
 356329672,S,python313Packages.notion-client,x86_64-linux
+356329685,S,python313Packages.notmuch,x86_64-linux
+356329675,S,python313Packages.notmuch2,x86_64-linux
 356418259,S,python313Packages.notobuilder,x86_64-linux
 356329691,S,python313Packages.notus-scanner,x86_64-linux
 356329676,S,python313Packages.nox,x86_64-linux
@@ -49214,6 +49231,7 @@ id,status,name,system
 356329714,S,python313Packages.nunavut,x86_64-linux
 356329771,S,python313Packages.nutils-poly,x86_64-linux
 356329790,S,python313Packages.nutils,x86_64-linux
+356418241,S,python313Packages.nvchecker,x86_64-linux
 356329755,S,python313Packages.nvdlfw-inspect,x86_64-linux
 356329719,S,python313Packages.nvdlib,x86_64-linux
 356329720,S,python313Packages.nvidia-ml-py,x86_64-linux
@@ -49384,6 +49402,7 @@ id,status,name,system
 356329889,S,python313Packages.opentelemetry-exporter-prometheus,x86_64-linux
 356329891,S,python313Packages.opentelemetry-instrumentation-aiohttp-client,x86_64-linux
 356329890,S,python313Packages.opentelemetry-instrumentation-asgi,x86_64-linux
+356418388,S,python313Packages.opentelemetry-instrumentation-celery,x86_64-linux
 356329944,S,python313Packages.opentelemetry-instrumentation-dbapi,x86_64-linux
 356329901,S,python313Packages.opentelemetry-instrumentation-django,x86_64-linux
 356329895,S,python313Packages.opentelemetry-instrumentation-fastapi,x86_64-linux
@@ -49792,6 +49811,7 @@ id,status,name,system
 356330314,S,python313Packages.plexwebsocket,x86_64-linux
 356330316,S,python313Packages.plink,x86_64-linux
 356330363,S,python313Packages.plone-testing,x86_64-linux
+356418801,S,python313Packages.ploomber-core,x86_64-linux
 356330315,S,python313Packages.plotext,x86_64-linux
 356330319,S,python313Packages.plotille,x86_64-linux
 356330317,S,python313Packages.plotly,x86_64-linux
@@ -49867,6 +49887,7 @@ id,status,name,system
 356330388,S,python313Packages.portpicker,x86_64-linux
 356330413,S,python313Packages.posix-ipc,x86_64-linux
 356330393,S,python313Packages.postgrest,x86_64-linux
+356418880,S,python313Packages.posthog,x86_64-linux
 356330392,S,python313Packages.pot,x86_64-linux
 356330398,S,python313Packages.potentials,x86_64-linux
 356330428,S,python313Packages.potr,x86_64-linux
@@ -50263,6 +50284,7 @@ id,status,name,system
 356330788,S,python313Packages.pyct,x86_64-linux
 356330854,S,python313Packages.pyctr,x86_64-linux
 356330789,S,python313Packages.pycups,x86_64-linux
+356419255,S,python313Packages.pycurl,x86_64-linux
 356330824,S,python313Packages.pycycling,x86_64-linux
 356330808,S,python313Packages.pycync,x86_64-linux
 356330811,S,python313Packages.pycyphal,x86_64-linux
@@ -50323,6 +50345,7 @@ id,status,name,system
 356330847,S,python313Packages.pydriller,x86_64-linux
 356330876,S,python313Packages.pydroid-ipcam,x86_64-linux
 356330849,S,python313Packages.pydroplet,x86_64-linux
+356419318,S,python313Packages.pydruid,x86_64-linux
 356330851,S,python313Packages.pydsdl,x86_64-linux
 356330852,S,python313Packages.pydub,x86_64-linux
 356330867,S,python313Packages.pyduke-energy,x86_64-linux
@@ -51067,6 +51090,7 @@ id,status,name,system
 356331599,S,python313Packages.pytest-cache,x86_64-linux
 356331600,S,python313Packages.pytest-cases,x86_64-linux
 356331719,S,python313Packages.pytest-catchlog,x86_64-linux
+356420058,S,python313Packages.pytest-celery,x86_64-linux
 356331603,S,python313Packages.pytest-check,x86_64-linux
 356331618,S,python313Packages.pytest-cid,x86_64-linux
 356331605,S,python313Packages.pytest-click,x86_64-linux
@@ -51961,6 +51985,7 @@ id,status,name,system
 356332500,S,python313Packages.rpds-py,x86_64-linux
 356332501,S,python313Packages.rpi-bad-power,x86_64-linux
 356332502,S,python313Packages.rpi-gpio,x86_64-linux
+356420938,S,python313Packages.rpkg,x86_64-linux
 356332551,S,python313Packages.rplcd,x86_64-linux
 356332506,S,python313Packages.rply,x86_64-linux
 356332507,S,python313Packages.rpm,x86_64-linux
@@ -52102,11 +52127,14 @@ id,status,name,system
 356332767,S,python313Packages.scikits-odes-daepack,x86_64-linux
 356332777,S,python313Packages.scikits-odes-sundials,x86_64-linux
 356332813,S,python313Packages.scikits-odes,x86_64-linux
+356332648,S,python313Packages.sciline,x86_64-linux
 356332647,S,python313Packages.scim2-client,x86_64-linux
 356332649,S,python313Packages.scim2-filter-parser,x86_64-linux
 356332650,S,python313Packages.scim2-models,x86_64-linux
 356332651,S,python313Packages.scim2-server,x86_64-linux
 356332654,S,python313Packages.scim2-tester,x86_64-linux
+356332653,S,python313Packages.scipp,x86_64-linux
+356332674,S,python313Packages.scippnexus,x86_64-linux
 356332656,S,python313Packages.scipy-stubs,x86_64-linux
 356332655,S,python313Packages.scipy,x86_64-linux
 356332657,S,python313Packages.scmrepo,x86_64-linux
@@ -52898,6 +52926,7 @@ id,status,name,system
 356333461,S,python313Packages.tempman,x86_64-linux
 356333462,S,python313Packages.tempora,x86_64-linux
 356333465,S,python313Packages.tenacity,x86_64-linux
+356421904,S,python313Packages.tenant-schemas-celery,x86_64-linux
 356421961,S,python313Packages.tencentcloud-sdk-python,x86_64-linux
 356333490,S,python313Packages.tendo,x86_64-linux
 356333469,S,python313Packages.tensorboard-data-server,x86_64-linux
@@ -54124,6 +54153,7 @@ id,status,name,system
 356334695,S,python313Packages.uritools,x86_64-linux
 356334697,S,python313Packages.url-normalize,x86_64-linux
 356334770,S,python313Packages.urlextract,x86_64-linux
+356423199,S,python313Packages.urlgrabber,x86_64-linux
 356334701,S,python313Packages.urllib3-future,x86_64-linux
 356334699,S,python313Packages.urllib3,x86_64-linux
 356334740,S,python313Packages.urlman,x86_64-linux
@@ -54353,6 +54383,7 @@ id,status,name,system
 356334929,S,python313Packages.weheat,x86_64-linux
 356334928,S,python313Packages.werkzeug,x86_64-linux
 356334944,S,python313Packages.west,x86_64-linux
+356423370,S,python313Packages.wfuzz,x86_64-linux
 356334931,S,python313Packages.wget,x86_64-linux
 356334932,S,python313Packages.wgpu,x86_64-linux
 356334934,S,python313Packages.whatthepatch,x86_64-linux
@@ -56750,6 +56781,7 @@ id,status,name,system
 356337391,S,python314Packages.devolo-home-control-api,x86_64-linux
 356337354,S,python314Packages.devolo-plc-api,x86_64-linux
 356337343,S,python314Packages.devpi-common,x86_64-linux
+356337347,S,python314Packages.devpi-server,x86_64-linux
 356337358,S,python314Packages.devtools,x86_64-linux
 356337348,S,python314Packages.dextrace,x86_64-linux
 356337351,S,python314Packages.dfdiskcache,x86_64-linux
@@ -60541,6 +60573,8 @@ id,status,name,system
 356341170,S,python314Packages.notify-py,x86_64-linux
 356341171,S,python314Packages.notify2,x86_64-linux
 356341173,S,python314Packages.notion-client,x86_64-linux
+356341176,S,python314Packages.notmuch,x86_64-linux
+356341174,S,python314Packages.notmuch2,x86_64-linux
 356429610,S,python314Packages.notobuilder,x86_64-linux
 356341178,S,python314Packages.notus-scanner,x86_64-linux
 356341177,S,python314Packages.nox,x86_64-linux
@@ -70289,6 +70323,7 @@ id,status,name,system
 356351014,S,solana-platform-tools,x86_64-linux
 356351006,S,solana-platform-tools_154,x86_64-linux
 356351015,S,solana-platform-tools_157,x86_64-linux
+356351008,S,solanum,x86_64-linux
 356351011,S,solargraph,x86_64-linux
 356351018,S,solarus-launcher,x86_64-linux
 356351024,S,solarus-quest-editor,x86_64-linux
@@ -71279,6 +71314,7 @@ id,status,name,system
 356352002,S,tabby-agent,x86_64-linux
 356352016,S,tabiew,x86_64-linux
 356352004,S,tabula-java,x86_64-linux
+356352011,S,tabularis,x86_64-linux
 356352006,S,tabview,x86_64-linux
 356352007,S,tacacsplus,x86_64-linux
 356352031,S,tacent,x86_64-linux
@@ -73648,6 +73684,9 @@ id,status,name,system
 356354366,S,tests.ld-library-path,x86_64-linux
 356354395,S,tests.lib-tests,x86_64-linux
 356354391,S,tests.makeBinaryWrapper,x86_64-linux
+356354380,S,tests.makeHardcodeGsettingsPatch.basic,x86_64-linux
+356354370,S,tests.makeHardcodeGsettingsPatch.existsFn,x86_64-linux
+356354371,S,tests.makeHardcodeGsettingsPatch.patches,x86_64-linux
 356354376,S,tests.makeWrapper,x86_64-linux
 356440506,S,tests.nixos-functions.nixos-test,x86_64-linux
 356354382,S,tests.nixosOptionsDoc.commonMark,x86_64-linux
@@ -74234,6 +74273,7 @@ id,status,name,system
 356354906,S,tg,x86_64-linux
 356354897,S,tgeraser,x86_64-linux
 356354898,S,tgpt,x86_64-linux
+356354910,S,tgrep,x86_64-linux
 356354904,S,tgswitch,x86_64-linux
 356354930,S,tgt,x86_64-linux
 356354902,S,thanos,x86_64-linux
@@ -78355,6 +78395,7 @@ id,status,name,system
 356359059,S,xxh,x86_64-linux
 356359052,S,xxhash,x86_64-linux
 356359065,S,xxkb,x86_64-linux
+356359098,S,xyce-parallel,x86_64-linux
 356359094,S,xyce,x86_64-linux
 356359056,S,xygrib,x86_64-linux
 356359057,S,xylib,x86_64-linux

@@ -1,15 +1,11 @@
 id,name
-356280689,aerc
-356280680,afew
 356280816,agentic-radar
 356281122,albyhub
-356281171,alot
 356281259,amnezia-vpn-bin
 356379327,anytype-cli
 356281439,apacheHttpdPackages.mod_tile
 356281438,apacheHttpdPackages_2_4.mod_tile
 356281553,archivy
-356281849,astroid
 356281966,aurral
 356281996,avalanchego
 356282078,ax25-tools
@@ -34,13 +30,9 @@ id,name
 356285025,chirpstack-rest-api
 356285213,cline
 356285283,clojure-mcp-light
-356285490,coccinelle
 356285395,code-server
-356286079,cvehound
 356286193,dartsim
 356286243,dbqn-native
-356286476,devpi-client
-356286472,devpi-server
 356286501,dhall-docs
 356286558,digibyte
 356286576,directfb
@@ -58,7 +50,6 @@ id,name
 356288164,fedimint
 356288747,foxotron
 356289569,ghidra-extensions.ghidra-firmware-utils
-356289554,ghidra-extensions.gnudisassembler
 356289501,ghost
 356289548,gimme-aws-creds
 356289601,git-chain
@@ -471,7 +462,6 @@ id,name
 356297836,haskellPackages.nix-lang
 356297851,haskellPackages.notifications-tray-icon
 356297854,haskellPackages.notion-client
-356297848,haskellPackages.notmuch
 356297849,haskellPackages.nova-net
 356297862,haskellPackages.num-non-negative
 356297874,haskellPackages.numbered-semigroups
@@ -806,7 +796,6 @@ id,name
 356305248,libnop
 356305593,libsForQt5.qtmpris
 356305655,libserdes
-356305969,lieer
 356306122,linuxKernel.packages.linux_6_1.batman_adv
 356306112,linuxKernel.packages.linux_6_1.chipsec
 356306114,linuxKernel.packages.linux_6_1.drbd
@@ -869,3 +858,7 @@ id,name
 356306748,linuxKernel.packages.linux_7_3.vmm_clock
 356306805,linuxKernel.packages.linux_xanmod.chipsec
 356306802,linuxKernel.packages.linux_xanmod.drbd
+356306784,linuxKernel.packages.linux_xanmod.ecapture
+356306876,linuxKernel.packages.linux_xanmod.vmm_clock
+356306936,linuxKernel.packages.linux_xanmod_latest.chipsec
+356306915,linuxKernel.packages.linux_xanmod_latest.drbd
