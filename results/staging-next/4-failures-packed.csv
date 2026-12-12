@@ -8,6 +8,7 @@ apacheHttpdPackages_2_4.mod_tile,356281438,,,
 apfs-fuse,,,,356379390
 arcanist,,,,356379459
 archivemount,,,,356379465
+aurral,356281966,,,
 avalanchego,356281996,,,356379810
 ax25-tools,356282078,,,
 azure-cli-extensions.aosm,356282127,,,356379918
@@ -60,6 +61,7 @@ dislocker,,,,356383614
 dleyna,,,,356383659
 dolfinx,,,,356383815
 dorion,,,,356383808
+ecapture,356287392,,,
 eigenwallet,356287469,,,
 ela-widget-tools,,,,356384243
 electrum,,,,356754950
@@ -82,6 +84,7 @@ flet-client-flutter,,,,356755112
 flex-launcher,,,,356384951
 flye,,,,356385024
 ford,,,,356385136
+foxotron,356288747,,,
 freepv,,,,356385211
 fstar,,,,356385404
 g15daemon,,,,356385308
@@ -568,6 +571,13 @@ haskellPackages.zot,,,,356395170
 haskellPackages.zxcvbn-hs,356300980,,,356395185
 hexagonrpc,,,,356395292
 hilbish,356301208,,,356395326
+home-assistant-custom-components.hcl_lighting,356755418,,,
+home-assistant-custom-components.powercalc,356755452,,,
+home-assistant-custom-components.yandex-station,356755465,,,
+hyprlandPlugins.hyprgrass,356301959,,,
+hyprlandPlugins.hyprsplit,356301954,,,
+hyprlandPlugins.hyprtasking,356301963,,,
+hyprlandPlugins.imgborders,356301964,,,
 iam-policy-json-to-terraform,356302057,,,356395894
 icesprog,,,,356395918
 id3,,,,356395945
@@ -576,6 +586,7 @@ idrisPackages.mhd,,,,356396007
 idrisPackages.pacman,,,,356396016
 ieda,356755559,,,
 insulator2,356302507,,,
+interactive-html-bom-inti-cmnb,356302533,,,
 ios-webkit-debug-proxy,356302569,,,
 ipfs-cluster,356302619,,,356396281
 irrd,356302727,,,
@@ -596,7 +607,6 @@ keeperrl,356303872,,,
 key,,,,356397462
 kmonad,,,,356397097
 kodiPackages.plex-for-kodi,,,,356397158
-kopuz,,,,356397214
 kphotoalbum,356397221,,,
 kpt,356304210,,,356397220
 kubectl-kcl,356304290,,,
@@ -624,6 +634,7 @@ libxc_7,,,,356398441
 linkchecker,,,,356398501
 linuxKernel.packages.linux_6_1.batman_adv,356756074,,,
 linuxKernel.packages.linux_6_1.chipsec,356756072,,,
+linuxKernel.packages.linux_6_1.ecapture,356756111,,,
 linuxKernel.packages.linux_6_1.framework-laptop-kmod,356756084,,,
 linuxKernel.packages.linux_6_1.lenovo-legion-module,356756103,,,
 linuxKernel.packages.linux_6_1.morse-driver,356756144,,,
@@ -639,6 +650,7 @@ linuxKernel.packages.linux_6_1.rtl88xxau-aircrack,356756142,,,
 linuxKernel.packages.linux_6_1.systemd,356756152,,,
 linuxKernel.packages.linux_6_1.tuxedo-drivers,356756183,,,
 linuxKernel.packages.linux_6_12.chipsec,356756208,,,
+linuxKernel.packages.linux_6_12.ecapture,356756214,,,
 linuxKernel.packages.linux_6_12.ethercat,356756222,,,
 linuxKernel.packages.linux_6_12.rtl8188eus-aircrack,356756259,,,
 linuxKernel.packages.linux_6_12.rtl8192eu,356756261,,,
@@ -649,9 +661,11 @@ linuxKernel.packages.linux_6_12.rtl8821cu,356756267,,,
 linuxKernel.packages.linux_6_12.rtl8852au,356756318,,,
 linuxKernel.packages.linux_6_12.rtl88xxau-aircrack,356756304,,,
 linuxKernel.packages.linux_6_18.chipsec,356756374,,,
+linuxKernel.packages.linux_6_18.ecapture,356756381,,,
 linuxKernel.packages.linux_6_18.vmm_clock,356756423,,,
 linuxKernel.packages.linux_6_6.chipsec,356756478,,,
 linuxKernel.packages.linux_6_6.corefreq,356756463,,,
+linuxKernel.packages.linux_6_6.ecapture,356756492,,,
 linuxKernel.packages.linux_6_6.gasket,356756491,,,
 linuxKernel.packages.linux_6_6.rtl8188eus-aircrack,356756515,,,
 linuxKernel.packages.linux_6_6.rtl8192eu,356756555,,,
@@ -666,6 +680,7 @@ linuxKernel.packages.linux_6_6.tbs,356756539,,,
 linuxKernel.packages.linux_6_6.tuxedo-drivers,356756554,,,
 linuxKernel.packages.linux_6_6.xone,356756565,,,
 linuxKernel.packages.linux_7_3.chipsec,356756612,,,
+linuxKernel.packages.linux_7_3.ecapture,356756589,,,
 linuxKernel.packages.linux_7_3.lkrg,356756619,,,
 linuxKernel.packages.linux_7_3.nvidia_x11_beta_open,356756630,,,
 linuxKernel.packages.linux_7_3.rtl8821cu,356756655,,,
@@ -673,8 +688,10 @@ linuxKernel.packages.linux_7_3.system76-acpi,356756687,,,
 linuxKernel.packages.linux_7_3.tsme-test,356756664,,,
 linuxKernel.packages.linux_7_3.vmm_clock,356756685,,,
 linuxKernel.packages.linux_xanmod.chipsec,356756702,,,
+linuxKernel.packages.linux_xanmod.ecapture,356756711,,,
 linuxKernel.packages.linux_xanmod.vmm_clock,356756818,,,
 linuxKernel.packages.linux_xanmod_latest.chipsec,356756831,,,
+linuxKernel.packages.linux_xanmod_latest.ecapture,356756834,,,
 linuxKernel.packages.linux_xanmod_latest.lkrg,356756865,,,
 linuxKernel.packages.linux_xanmod_latest.nvidia_x11_beta_open,356756875,,,
 linuxKernel.packages.linux_xanmod_latest.rtl8821cu,356756909,,,
@@ -682,6 +699,7 @@ linuxKernel.packages.linux_xanmod_latest.system76-acpi,356756917,,,
 linuxKernel.packages.linux_xanmod_latest.tsme-test,356757063,,,
 linuxKernel.packages.linux_xanmod_latest.vmm_clock,356756924,,,
 linuxKernel.packages.linux_xanmod_stable.chipsec,356756948,,,
+linuxKernel.packages.linux_xanmod_stable.ecapture,356756979,,,
 linuxKernel.packages.linux_xanmod_stable.lkrg,356756992,,,
 linuxKernel.packages.linux_xanmod_stable.nvidia_x11_beta_open,356757002,,,
 linuxKernel.packages.linux_xanmod_stable.rtl8821cu,356757020,,,
@@ -689,6 +707,7 @@ linuxKernel.packages.linux_xanmod_stable.system76-acpi,356757032,,,
 linuxKernel.packages.linux_xanmod_stable.tsme-test,356757064,,,
 linuxKernel.packages.linux_xanmod_stable.vmm_clock,356757048,,,
 linuxKernel.packages.linux_zen.chipsec,356757068,,,
+linuxKernel.packages.linux_zen.ecapture,356757079,,,
 linuxKernel.packages.linux_zen.lkrg,356757112,,,
 linuxKernel.packages.linux_zen.nvidia_x11_beta_open,356757122,,,
 linuxKernel.packages.linux_zen.rtl8821cu,356757143,,,
@@ -696,8 +715,10 @@ linuxKernel.packages.linux_zen.system76-acpi,356757153,,,
 linuxKernel.packages.linux_zen.tsme-test,356757161,,,
 linuxKernel.packages.linux_zen.vmm_clock,356757173,,,
 linuxPackages.chipsec,356757205,,,
+linuxPackages.ecapture,356757233,,,
 linuxPackages.vmm_clock,356757290,,,
 linuxPackages_latest.chipsec,356757326,,,
+linuxPackages_latest.ecapture,356757360,,,
 linuxPackages_latest.lkrg,356757363,,,
 linuxPackages_latest.nvidia_x11_beta_open,356757372,,,
 linuxPackages_latest.rtl8821cu,356757391,,,
@@ -705,8 +726,10 @@ linuxPackages_latest.system76-acpi,356757400,,,
 linuxPackages_latest.tsme-test,356757406,,,
 linuxPackages_latest.vmm_clock,356757419,,,
 linuxPackages_xanmod.chipsec,356757448,,,
+linuxPackages_xanmod.ecapture,356757462,,,
 linuxPackages_xanmod.vmm_clock,356757544,,,
 linuxPackages_xanmod_latest.chipsec,356757572,,,
+linuxPackages_xanmod_latest.ecapture,356757582,,,
 linuxPackages_xanmod_latest.lkrg,356757604,,,
 linuxPackages_xanmod_latest.nvidia_x11_beta_open,356757616,,,
 linuxPackages_xanmod_latest.rtl8821cu,356757635,,,
@@ -714,6 +737,7 @@ linuxPackages_xanmod_latest.system76-acpi,356757644,,,
 linuxPackages_xanmod_latest.tsme-test,356757658,,,
 linuxPackages_xanmod_latest.vmm_clock,356757663,,,
 linuxPackages_xanmod_stable.chipsec,356757688,,,
+linuxPackages_xanmod_stable.ecapture,356757696,,,
 linuxPackages_xanmod_stable.lkrg,356757731,,,
 linuxPackages_xanmod_stable.nvidia_x11_beta_open,356757737,,,
 linuxPackages_xanmod_stable.rtl8821cu,356757757,,,
@@ -721,6 +745,7 @@ linuxPackages_xanmod_stable.system76-acpi,356757765,,,
 linuxPackages_xanmod_stable.tsme-test,356757770,,,
 linuxPackages_xanmod_stable.vmm_clock,356757788,,,
 linuxPackages_zen.chipsec,356757812,,,
+linuxPackages_zen.ecapture,356757828,,,
 linuxPackages_zen.lkrg,356757852,,,
 linuxPackages_zen.nvidia_x11_beta_open,356757860,,,
 linuxPackages_zen.rtl8821cu,356757880,,,
@@ -732,6 +757,7 @@ lixPackageSets.latest.nix-serve-ng,,,,356398842
 lixPackageSets.lix_2_95.nix-serve-ng,,,,356398861
 lixPackageSets.lix_2_96.nix-serve-ng,356758003,,,356398904
 lixPackageSets.stable.nix-serve-ng,,,,356398895
+lixStatic,356758045,,,
 llama-cpp-vulkan,,,,356398912
 llvmPackages_23.lldb,,,,356399221
 lngen,356308578,,,356399240
@@ -774,6 +800,7 @@ newlib,,,,356402113
 nexa,,,,356402111
 ngadmin,,,,356402158
 nilaway,356312158,,,356402170
+nix-scheduler-hook,356312278,,,
 nix-serve-ng,,,,356402261
 nixel,,,,356402286
 nmstate,,,,356402493
@@ -811,6 +838,7 @@ opencloud-desktop,,,,356758555
 openfoam-unwrapped,,,,356405809
 openonload,356316162,,,
 openpbs,,,,356405888
+openscap,356316244,,,
 openssh-askpass,,,,356405929
 openterface-qt,356316272,,,
 openutau,,,,356406229
@@ -841,12 +869,14 @@ pigeons,,,,356759042
 pinboard-notes-backup,356321632,,,356410965
 pint,356321668,,,356410990
 pkgit,,,,356411045
+pkgsRocm.ieda,356759107,,,
 pkgsRocm.migrate,356321875,,,
 pkgsRocm.pdi,356321924,,,
 pkgsRocm.python3Packages.firedrake,356322151,,,
 pkgsRocm.python3Packages.gdcm,356322016,,,
 pkgsRocm.python3Packages.gpuctypes,356322024,,,
 pkgsRocm.python3Packages.itk,356322049,,,
+pkgsRocm.python3Packages.piper-phonemize,356759228,,,
 plakar-plugin-nfs,356322409,,,356411205
 plakar-plugin-sftp,356322393,,,356411222
 plakar-plugin-smb,356322394,,,356411201
@@ -911,6 +941,7 @@ python313Packages.gdb-pt-dump,356326919,,,356415423
 python313Packages.gdcm,356326902,,,356415427
 python313Packages.glueviz,356327100,,,356415551
 python313Packages.google-cloud-aiplatform,,,,356415630
+python313Packages.grain,356759888,,,
 python313Packages.ha-mcp,,,,356759905
 python313Packages.hg-git,356327404,,,356415882
 python313Packages.hydrogram,356327665,,,356416184
@@ -924,7 +955,7 @@ python313Packages.libselinux,356328383,,,
 python313Packages.linode-api,356328446,,,356416946
 python313Packages.llama-cloud,356328486,,,356416961
 python313Packages.lttng,356328628,,,
-python313Packages.mdtraj,,,,356417285
+python313Packages.mdtraj,356328770,,,356417285
 python313Packages.mergedb,356328818,,,356417305
 python313Packages.meteoalarmapi,356328822,,,356417317
 python313Packages.mflux,,,,356417332
@@ -936,10 +967,11 @@ python313Packages.nglview,356329600,,,356418095
 python313Packages.nuclear,356329690,,,356418196
 python313Packages.numba-scipy,356329767,,,356418217
 python313Packages.openexr,356329851,,,356418351
+python313Packages.openmm-torch,356329860,,,
 python313Packages.opentelemetry-instrumentation-botocore,356329893,,,356418436
 python313Packages.optiland,,,,356418459
 python313Packages.otcextensions,356330097,,,356418643
-python313Packages.panphon,,,,356418548
+python313Packages.panphon,356418549,,,356418548
 python313Packages.peewee-migrate_1,356330165,,,356418707
 python313Packages.pex-entysec,356760261,,,
 python313Packages.phonopy,,,,356418710
@@ -953,13 +985,13 @@ python313Packages.pylibjpeg-rle,,,,356419578
 python313Packages.pylsl,,,,356419610
 python313Packages.pyoxipng,356331399,,,
 python313Packages.pyqtgraph,356331368,,,356419836
+python313Packages.pyslurm,356331499,,,
 python313Packages.pytest-selenium,356331792,,,356420189
 python313Packages.python-redis-lock,,,,356420380
 python313Packages.pyttsx3,,,,356420511
 python313Packages.raylib,,,,356420700
 python313Packages.rds2py,,,,356420701
 python313Packages.rmrl,356332460,,,356420890
-python313Packages.scalene,,,,356421050
 python313Packages.setuptools-odoo,356332773,,,356421201
 python313Packages.sigrok,356332822,,,356421253
 python313Packages.silver-platter,356332882,,,356421307
@@ -972,7 +1004,7 @@ python313Packages.subarulink,356333328,,,356421756
 python313Packages.surepy,356333365,,,356421811
 python313Packages.swi-tools,356333377,,,356421831
 python313Packages.tcxparser,356333447,,,356421878
-python313Packages.temporalio,,,,356421901
+python313Packages.temporalio,356333466,,,356421901
 python313Packages.torch-checkpointing,,,,356422170
 python313Packages.trino,,,,356422538
 python313Packages.valetudo-map-parser,,,,356423198
@@ -993,6 +1025,7 @@ python314Packages.dask-ml,356337248,,,356425633
 python314Packages.datashader,356337234,,,356425686
 python314Packages.dedupe,356337593,,,356425779
 python314Packages.deebot-client,,,,356425770
+python314Packages.deepspeed,,,,356425718
 python314Packages.deid,,,,356425774
 python314Packages.desktop-notifier,,,,356425757
 python314Packages.devpi-web,356337356,,,356425789
@@ -1013,6 +1046,7 @@ python314Packages.gdb-pt-dump,356338419,,,356426910
 python314Packages.gdcm,356338412,,,356426856
 python314Packages.glueviz,356338586,,,356427102
 python314Packages.google-cloud-aiplatform,,,,356427020
+python314Packages.grain,356761228,,,
 python314Packages.ha-mcp,,,,356761246
 python314Packages.hg-git,356338849,,,356427291
 python314Packages.hydrogram,356339168,,,356427603
@@ -1025,7 +1059,7 @@ python314Packages.lgpio,356339909,,,
 python314Packages.libselinux,356339883,,,
 python314Packages.linode-api,356339976,,,356428370
 python314Packages.lttng,356340131,,,
-python314Packages.mdtraj,,,,356428682
+python314Packages.mdtraj,356340285,,,356428682
 python314Packages.mergedb,356340325,,,356428708
 python314Packages.meteoalarmapi,356340362,,,356428741
 python314Packages.mflux,,,,356428739
@@ -1037,10 +1071,11 @@ python314Packages.nglview,356341117,,,356429511
 python314Packages.nuclear,356341300,,,356429688
 python314Packages.numba-scipy,356341226,,,356429617
 python314Packages.openexr,356341352,,,356429768
+python314Packages.openmm-torch,356341382,,,
 python314Packages.opentelemetry-instrumentation-botocore,356341451,,,356429856
 python314Packages.optiland,,,,356429845
 python314Packages.otcextensions,356341517,,,356429934
-python314Packages.panphon,,,,356429963
+python314Packages.panphon,356429962,,,356429963
 python314Packages.peewee-migrate_1,356341665,,,356430106
 python314Packages.pex-entysec,356761600,,,
 python314Packages.phonopy,,,,356430124
@@ -1054,6 +1089,7 @@ python314Packages.pylibjpeg-rle,,,,356430978
 python314Packages.pylsl,,,,356431009
 python314Packages.pyoxipng,356342793,,,
 python314Packages.pyqtgraph,356342863,,,356431245
+python314Packages.pyslurm,356342984,,,
 python314Packages.pytest-selenium,356343266,,,356431586
 python314Packages.python-redis-lock,,,,356431794
 python314Packages.pyttsx3,,,,356431906
@@ -1071,14 +1107,13 @@ python314Packages.sphinx-mdinclude,356344575,,,356432907
 python314Packages.stp,,,,356433122
 python314Packages.swi-tools,356344868,,,356433217
 python314Packages.tcxparser,356344964,,,356433310
-python314Packages.temporalio,,,,356433308
+python314Packages.temporalio,356344955,,,356433308
 python314Packages.torch-checkpointing,,,,356433541
 python314Packages.trino,,,,356433928
 python314Packages.tstr,356345594,,,356433947
 python314Packages.valetudo-map-parser,,,,356434617
 python314Packages.vowpalwabbit,,,,356434662
 python314Packages.zc-buildout,356346644,,,356434990
-qbittorrent-enhanced,,,,356762173
 qcm,356762174,,,
 qemu-python-utils,,,,356435093
 qmic,,,,356435118
@@ -1123,6 +1158,7 @@ snagboot,356350933,,,
 snid,,,,356438537
 solana-agave,,,,356438600
 spades,,,,356438675
+speech-tools,356351170,,,
 spglib,,,,356438722
 spoofdpi,,,,356438770
 sslstrip,,,,356438889
@@ -1160,6 +1196,7 @@ tests.hardeningFlags-gcc.sfa1explicitEnabledExecTest,,,,356440155
 tests.hardeningFlags-gcc.sfa3StdenvUnsuppDoesntUnsuppSfa1ExecTest,,,,356440157
 tests.hardeningFlags-gcc.sfa3explicitDisabledDoesntDisableSfa1ExecTest,,,,356440151
 tests.hardeningFlags-gcc.sfa3explicitEnabledProtectsDefLen1ExecTest,,,,356440145
+tests.home-assistant-components.openai_conversation,356763641,,,
 tests.testers.hasCmakeConfigModules.eigen-does-not-have-eigen,,,,356440579
 teyjus,,,,356440820
 timewall,,,,356440957
@@ -1191,7 +1228,6 @@ wordcraft,,,,356444018
 world-wall-clock,356358449,,,356444057
 wxc,,,,356444107
 xdriinfo,,,,356444198
-xtool,,,,356444410
 yap,356359104,,,
 zabbix-cli,356359346,,,356444627
 zabbix.agent2,,,,356444612

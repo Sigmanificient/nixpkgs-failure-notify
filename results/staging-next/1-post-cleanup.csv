@@ -3,6 +3,7 @@ id,status,name,system
 356378633,F,ac-library,aarch64-darwin
 356378649,F,acme-client,aarch64-darwin
 356754350,D,agentic-radar,aarch64-darwin
+356754339,D,agentic-radar,x86_64-linux
 356281122,D,albyhub,x86_64-linux
 356281259,F,amnezia-vpn-bin,x86_64-linux
 356379503,F,anytype-cli,aarch64-darwin
@@ -12,6 +13,7 @@ id,status,name,system
 356379390,F,apfs-fuse,aarch64-darwin
 356379459,F,arcanist,aarch64-darwin
 356379465,F,archivemount,aarch64-darwin
+356281966,F,aurral,x86_64-linux
 356379810,F,avalanchego,aarch64-darwin
 356281996,F,avalanchego,x86_64-linux
 356379852,D,aw-notify,aarch64-darwin
@@ -90,6 +92,7 @@ id,status,name,system
 356383659,F,dleyna,aarch64-darwin
 356383815,F,dolfinx,aarch64-darwin
 356383808,F,dorion,aarch64-darwin
+356287392,F,ecapture,x86_64-linux
 356287336,D,ecc,x86_64-linux
 356384305,D,echidna,aarch64-darwin
 356287502,D,echidna,x86_64-linux
@@ -120,7 +123,9 @@ id,status,name,system
 356384987,D,flow,aarch64-darwin
 356385024,F,flye,aarch64-darwin
 356385136,F,ford,aarch64-darwin
+356288747,F,foxotron,x86_64-linux
 356385211,F,freepv,aarch64-darwin
+356755143,D,frigate,x86_64-linux
 356385404,F,fstar,aarch64-darwin
 356385284,D,fulcrum,aarch64-darwin
 356385308,F,g15daemon,aarch64-darwin
@@ -1596,8 +1601,15 @@ id,status,name,system
 356395292,F,hexagonrpc,aarch64-darwin
 356395326,F,hilbish,aarch64-darwin
 356301208,F,hilbish,x86_64-linux
+356755418,F,home-assistant-custom-components.hcl_lighting,x86_64-linux
+356755452,F,home-assistant-custom-components.powercalc,x86_64-linux
+356755465,F,home-assistant-custom-components.yandex-station,x86_64-linux
 356755514,D,hydrus,aarch64-darwin
 356755512,D,hydrus,x86_64-linux
+356301959,F,hyprlandPlugins.hyprgrass,x86_64-linux
+356301954,F,hyprlandPlugins.hyprsplit,x86_64-linux
+356301963,F,hyprlandPlugins.hyprtasking,x86_64-linux
+356301964,F,hyprlandPlugins.imgborders,x86_64-linux
 356395894,F,iam-policy-json-to-terraform,aarch64-darwin
 356302057,F,iam-policy-json-to-terraform,x86_64-linux
 356395950,D,icecast,aarch64-darwin
@@ -1607,11 +1619,13 @@ id,status,name,system
 356396007,F,idrisPackages.mhd,aarch64-darwin
 356396016,F,idrisPackages.pacman,aarch64-darwin
 356755559,F,ieda,x86_64-linux
+356755591,D,immich-ml,x86_64-linux
 356396237,D,inkcut,aarch64-darwin
 356302472,D,inkcut,x86_64-linux
 356396236,D,inkscape-extensions.inkcut,aarch64-darwin
 356302473,D,inkscape-extensions.inkcut,x86_64-linux
 356302507,F,insulator2,x86_64-linux
+356302533,F,interactive-html-bom-inti-cmnb,x86_64-linux
 356302569,F,ios-webkit-debug-proxy,x86_64-linux
 356396281,F,ipfs-cluster,aarch64-darwin
 356302619,F,ipfs-cluster,x86_64-linux
@@ -1645,10 +1659,10 @@ id,status,name,system
 356303872,F,keeperrl,x86_64-linux
 356397462,F,key,aarch64-darwin
 356303918,D,keylight-cli,x86_64-linux
+356303959,D,kibot,x86_64-linux
 356397087,D,kiwix-tools,aarch64-darwin
 356397097,F,kmonad,aarch64-darwin
 356397158,F,kodiPackages.plex-for-kodi,aarch64-darwin
-356397214,F,kopuz,aarch64-darwin
 356397221,F,kphotoalbum,x86_64-linux
 356397220,F,kpt,aarch64-darwin
 356304210,F,kpt,x86_64-linux
@@ -1679,6 +1693,7 @@ id,status,name,system
 356398501,F,linkchecker,aarch64-darwin
 356756074,F,linuxKernel.packages.linux_6_1.batman_adv,x86_64-linux
 356756072,F,linuxKernel.packages.linux_6_1.chipsec,x86_64-linux
+356756111,F,linuxKernel.packages.linux_6_1.ecapture,x86_64-linux
 356756084,F,linuxKernel.packages.linux_6_1.framework-laptop-kmod,x86_64-linux
 356756103,F,linuxKernel.packages.linux_6_1.lenovo-legion-module,x86_64-linux
 356756144,F,linuxKernel.packages.linux_6_1.morse-driver,x86_64-linux
@@ -1694,6 +1709,7 @@ id,status,name,system
 356756152,F,linuxKernel.packages.linux_6_1.systemd,x86_64-linux
 356756183,F,linuxKernel.packages.linux_6_1.tuxedo-drivers,x86_64-linux
 356756208,F,linuxKernel.packages.linux_6_12.chipsec,x86_64-linux
+356756214,F,linuxKernel.packages.linux_6_12.ecapture,x86_64-linux
 356756222,F,linuxKernel.packages.linux_6_12.ethercat,x86_64-linux
 356756259,F,linuxKernel.packages.linux_6_12.rtl8188eus-aircrack,x86_64-linux
 356756261,F,linuxKernel.packages.linux_6_12.rtl8192eu,x86_64-linux
@@ -1704,9 +1720,11 @@ id,status,name,system
 356756318,F,linuxKernel.packages.linux_6_12.rtl8852au,x86_64-linux
 356756304,F,linuxKernel.packages.linux_6_12.rtl88xxau-aircrack,x86_64-linux
 356756374,F,linuxKernel.packages.linux_6_18.chipsec,x86_64-linux
+356756381,F,linuxKernel.packages.linux_6_18.ecapture,x86_64-linux
 356756423,F,linuxKernel.packages.linux_6_18.vmm_clock,x86_64-linux
 356756478,F,linuxKernel.packages.linux_6_6.chipsec,x86_64-linux
 356756463,F,linuxKernel.packages.linux_6_6.corefreq,x86_64-linux
+356756492,F,linuxKernel.packages.linux_6_6.ecapture,x86_64-linux
 356756491,F,linuxKernel.packages.linux_6_6.gasket,x86_64-linux
 356756515,F,linuxKernel.packages.linux_6_6.rtl8188eus-aircrack,x86_64-linux
 356756555,F,linuxKernel.packages.linux_6_6.rtl8192eu,x86_64-linux
@@ -1721,6 +1739,7 @@ id,status,name,system
 356756554,F,linuxKernel.packages.linux_6_6.tuxedo-drivers,x86_64-linux
 356756565,F,linuxKernel.packages.linux_6_6.xone,x86_64-linux
 356756612,F,linuxKernel.packages.linux_7_3.chipsec,x86_64-linux
+356756589,F,linuxKernel.packages.linux_7_3.ecapture,x86_64-linux
 356756619,F,linuxKernel.packages.linux_7_3.lkrg,x86_64-linux
 356756630,F,linuxKernel.packages.linux_7_3.nvidia_x11_beta_open,x86_64-linux
 356756655,F,linuxKernel.packages.linux_7_3.rtl8821cu,x86_64-linux
@@ -1728,8 +1747,10 @@ id,status,name,system
 356756664,F,linuxKernel.packages.linux_7_3.tsme-test,x86_64-linux
 356756685,F,linuxKernel.packages.linux_7_3.vmm_clock,x86_64-linux
 356756702,F,linuxKernel.packages.linux_xanmod.chipsec,x86_64-linux
+356756711,F,linuxKernel.packages.linux_xanmod.ecapture,x86_64-linux
 356756818,F,linuxKernel.packages.linux_xanmod.vmm_clock,x86_64-linux
 356756831,F,linuxKernel.packages.linux_xanmod_latest.chipsec,x86_64-linux
+356756834,F,linuxKernel.packages.linux_xanmod_latest.ecapture,x86_64-linux
 356756865,F,linuxKernel.packages.linux_xanmod_latest.lkrg,x86_64-linux
 356756875,F,linuxKernel.packages.linux_xanmod_latest.nvidia_x11_beta_open,x86_64-linux
 356756909,F,linuxKernel.packages.linux_xanmod_latest.rtl8821cu,x86_64-linux
@@ -1737,6 +1758,7 @@ id,status,name,system
 356757063,F,linuxKernel.packages.linux_xanmod_latest.tsme-test,x86_64-linux
 356756924,F,linuxKernel.packages.linux_xanmod_latest.vmm_clock,x86_64-linux
 356756948,F,linuxKernel.packages.linux_xanmod_stable.chipsec,x86_64-linux
+356756979,F,linuxKernel.packages.linux_xanmod_stable.ecapture,x86_64-linux
 356756992,F,linuxKernel.packages.linux_xanmod_stable.lkrg,x86_64-linux
 356757002,F,linuxKernel.packages.linux_xanmod_stable.nvidia_x11_beta_open,x86_64-linux
 356757020,F,linuxKernel.packages.linux_xanmod_stable.rtl8821cu,x86_64-linux
@@ -1744,6 +1766,7 @@ id,status,name,system
 356757064,F,linuxKernel.packages.linux_xanmod_stable.tsme-test,x86_64-linux
 356757048,F,linuxKernel.packages.linux_xanmod_stable.vmm_clock,x86_64-linux
 356757068,F,linuxKernel.packages.linux_zen.chipsec,x86_64-linux
+356757079,F,linuxKernel.packages.linux_zen.ecapture,x86_64-linux
 356757112,F,linuxKernel.packages.linux_zen.lkrg,x86_64-linux
 356757122,F,linuxKernel.packages.linux_zen.nvidia_x11_beta_open,x86_64-linux
 356757143,F,linuxKernel.packages.linux_zen.rtl8821cu,x86_64-linux
@@ -1751,8 +1774,10 @@ id,status,name,system
 356757161,F,linuxKernel.packages.linux_zen.tsme-test,x86_64-linux
 356757173,F,linuxKernel.packages.linux_zen.vmm_clock,x86_64-linux
 356757205,F,linuxPackages.chipsec,x86_64-linux
+356757233,F,linuxPackages.ecapture,x86_64-linux
 356757290,F,linuxPackages.vmm_clock,x86_64-linux
 356757326,F,linuxPackages_latest.chipsec,x86_64-linux
+356757360,F,linuxPackages_latest.ecapture,x86_64-linux
 356757363,F,linuxPackages_latest.lkrg,x86_64-linux
 356757372,F,linuxPackages_latest.nvidia_x11_beta_open,x86_64-linux
 356757391,F,linuxPackages_latest.rtl8821cu,x86_64-linux
@@ -1760,8 +1785,10 @@ id,status,name,system
 356757406,F,linuxPackages_latest.tsme-test,x86_64-linux
 356757419,F,linuxPackages_latest.vmm_clock,x86_64-linux
 356757448,F,linuxPackages_xanmod.chipsec,x86_64-linux
+356757462,F,linuxPackages_xanmod.ecapture,x86_64-linux
 356757544,F,linuxPackages_xanmod.vmm_clock,x86_64-linux
 356757572,F,linuxPackages_xanmod_latest.chipsec,x86_64-linux
+356757582,F,linuxPackages_xanmod_latest.ecapture,x86_64-linux
 356757604,F,linuxPackages_xanmod_latest.lkrg,x86_64-linux
 356757616,F,linuxPackages_xanmod_latest.nvidia_x11_beta_open,x86_64-linux
 356757635,F,linuxPackages_xanmod_latest.rtl8821cu,x86_64-linux
@@ -1769,6 +1796,7 @@ id,status,name,system
 356757658,F,linuxPackages_xanmod_latest.tsme-test,x86_64-linux
 356757663,F,linuxPackages_xanmod_latest.vmm_clock,x86_64-linux
 356757688,F,linuxPackages_xanmod_stable.chipsec,x86_64-linux
+356757696,F,linuxPackages_xanmod_stable.ecapture,x86_64-linux
 356757731,F,linuxPackages_xanmod_stable.lkrg,x86_64-linux
 356757737,F,linuxPackages_xanmod_stable.nvidia_x11_beta_open,x86_64-linux
 356757757,F,linuxPackages_xanmod_stable.rtl8821cu,x86_64-linux
@@ -1776,6 +1804,7 @@ id,status,name,system
 356757770,F,linuxPackages_xanmod_stable.tsme-test,x86_64-linux
 356757788,F,linuxPackages_xanmod_stable.vmm_clock,x86_64-linux
 356757812,F,linuxPackages_zen.chipsec,x86_64-linux
+356757828,F,linuxPackages_zen.ecapture,x86_64-linux
 356757852,F,linuxPackages_zen.lkrg,x86_64-linux
 356757860,F,linuxPackages_zen.nvidia_x11_beta_open,x86_64-linux
 356757880,F,linuxPackages_zen.rtl8821cu,x86_64-linux
@@ -1790,6 +1819,7 @@ id,status,name,system
 356758003,F,lixPackageSets.lix_2_96.nix-serve-ng,x86_64-linux
 356398895,F,lixPackageSets.stable.nix-serve-ng,aarch64-darwin
 356758066,D,lixStatic,aarch64-darwin
+356758045,F,lixStatic,x86_64-linux
 356398912,F,llama-cpp-vulkan,aarch64-darwin
 356399221,F,llvmPackages_23.lldb,aarch64-darwin
 356399227,D,llvmPackages_23.lldbPlugins.llef,aarch64-darwin
@@ -1846,6 +1876,7 @@ id,status,name,system
 356402158,F,ngadmin,aarch64-darwin
 356402170,F,nilaway,aarch64-darwin
 356312158,F,nilaway,x86_64-linux
+356312278,F,nix-scheduler-hook,x86_64-linux
 356402261,F,nix-serve-ng,aarch64-darwin
 356758414,D,nixStatic,aarch64-darwin
 356402286,F,nixel,aarch64-darwin
@@ -1909,6 +1940,7 @@ id,status,name,system
 356405907,D,openfoam,aarch64-darwin
 356316162,F,openonload,x86_64-linux
 356405888,F,openpbs,aarch64-darwin
+356316244,F,openscap,x86_64-linux
 356758596,D,openshot-qt,aarch64-darwin
 356405953,D,opensmtpd-filter-dkimsign,aarch64-darwin
 356405929,F,openssh-askpass,aarch64-darwin
@@ -1954,6 +1986,8 @@ id,status,name,system
 356410990,F,pint,aarch64-darwin
 356321668,F,pint,x86_64-linux
 356411045,F,pkgit,aarch64-darwin
+356759107,F,pkgsRocm.ieda,x86_64-linux
+356759130,D,pkgsRocm.immich-ml,x86_64-linux
 356321875,F,pkgsRocm.migrate,x86_64-linux
 356321924,F,pkgsRocm.pdi,x86_64-linux
 356322032,D,pkgsRocm.python3Packages.dicom2nifti,x86_64-linux
@@ -1963,6 +1997,7 @@ id,status,name,system
 356322049,F,pkgsRocm.python3Packages.itk,x86_64-linux
 356759266,D,pkgsRocm.python3Packages.multiscale-spatial-image,x86_64-linux
 356759265,D,pkgsRocm.python3Packages.ngff-zarr,x86_64-linux
+356759228,F,pkgsRocm.python3Packages.piper-phonemize,x86_64-linux
 356759264,D,pkgsRocm.python3Packages.stytra,x86_64-linux
 356411205,F,plakar-plugin-nfs,aarch64-darwin
 356322409,F,plakar-plugin-nfs,x86_64-linux
@@ -2005,21 +2040,28 @@ id,status,name,system
 356323700,F,python-cosmopolitan,x86_64-linux
 356412385,F,python313Packages.aiohttp-remotes,aarch64-darwin
 356323891,F,python313Packages.aiohttp-remotes,x86_64-linux
+356759559,D,python313Packages.ale-py,x86_64-linux
 356413213,D,python313Packages.atomman,aarch64-darwin
+356759601,D,python313Packages.ax-platform,x86_64-linux
 356324834,F,python313Packages.babeltrace2,x86_64-linux
+356759609,D,python313Packages.bambi,x86_64-linux
 356413391,F,python313Packages.bayespy,aarch64-darwin
 356324838,F,python313Packages.bayespy,x86_64-linux
 356413403,F,python313Packages.beanhub-cli,aarch64-darwin
 356324880,F,python313Packages.beanhub-cli,x86_64-linux
 356413546,F,python313Packages.borb,aarch64-darwin
+356759651,D,python313Packages.botorch,x86_64-linux
+356759654,D,python313Packages.brax,x86_64-linux
 356413682,D,python313Packages.casatasks,aarch64-darwin
 356325184,D,python313Packages.casatasks,x86_64-linux
 356413681,D,python313Packages.casatools,aarch64-darwin
 356325183,F,python313Packages.casatools,x86_64-linux
 356413742,F,python313Packages.cgal,aarch64-darwin
 356325219,F,python313Packages.cgal,x86_64-linux
+356759693,D,python313Packages.cleanlab,x86_64-linux
 356413881,F,python313Packages.clr-loader,aarch64-darwin
 356325359,F,python313Packages.clr-loader,x86_64-linux
+356759698,D,python313Packages.clu,x86_64-linux
 356413882,F,python313Packages.colcon-argcomplete,aarch64-darwin
 356325381,F,python313Packages.colcon-argcomplete,x86_64-linux
 356414071,F,python313Packages.crochet,aarch64-darwin
@@ -2030,6 +2072,7 @@ id,status,name,system
 356325734,F,python313Packages.datashader,x86_64-linux
 356414392,F,python313Packages.dedupe,aarch64-darwin
 356325913,F,python313Packages.dedupe,x86_64-linux
+356759743,D,python313Packages.deepface,x86_64-linux
 356414294,F,python313Packages.deepspeed,aarch64-darwin
 356414295,F,python313Packages.deid,aarch64-darwin
 356414320,F,python313Packages.desktop-notifier,aarch64-darwin
@@ -2039,18 +2082,23 @@ id,status,name,system
 356325862,D,python313Packages.dicom2nifti,x86_64-linux
 356414372,F,python313Packages.disnake,aarch64-darwin
 356325879,F,python313Packages.disnake,x86_64-linux
+356759755,D,python313Packages.distrax,x86_64-linux
 356414654,F,python313Packages.django-vcache,aarch64-darwin
 356414634,F,python313Packages.djvulibre-python,aarch64-darwin
 356414637,F,python313Packages.dlib,aarch64-darwin
+356759763,D,python313Packages.dm-sonnet,x86_64-linux
 356414771,F,python313Packages.duct,aarch64-darwin
 356414766,F,python313Packages.duecredit,aarch64-darwin
 356326259,F,python313Packages.duecredit,x86_64-linux
+356759779,D,python313Packages.edward,x86_64-linux
 356414881,F,python313Packages.elastic-apm,aarch64-darwin
 356414915,F,python313Packages.emborg,aarch64-darwin
 356326395,F,python313Packages.emborg,x86_64-linux
 356414951,D,python313Packages.enamlx,aarch64-darwin
 356326405,D,python313Packages.enamlx,x86_64-linux
 356414989,D,python313Packages.epitran,aarch64-darwin
+356414942,D,python313Packages.epitran,x86_64-linux
+356759803,D,python313Packages.evosax,x86_64-linux
 356415010,F,python313Packages.exiv2,aarch64-darwin
 356415055,D,python313Packages.fabio,aarch64-darwin
 356415043,D,python313Packages.face-recognition,aarch64-darwin
@@ -2062,6 +2110,8 @@ id,status,name,system
 356326746,F,python313Packages.firedrake,x86_64-linux
 356415192,F,python313Packages.fla-core,aarch64-darwin
 356415249,D,python313Packages.flash-linear-attention,aarch64-darwin
+356759843,D,python313Packages.flax,x86_64-linux
+356759846,D,python313Packages.flowjax,x86_64-linux
 356415423,F,python313Packages.gdb-pt-dump,aarch64-darwin
 356326919,F,python313Packages.gdb-pt-dump,x86_64-linux
 356415427,F,python313Packages.gdcm,aarch64-darwin
@@ -2069,6 +2119,8 @@ id,status,name,system
 356415551,F,python313Packages.glueviz,aarch64-darwin
 356327100,F,python313Packages.glueviz,x86_64-linux
 356415630,F,python313Packages.google-cloud-aiplatform,aarch64-darwin
+356759888,F,python313Packages.grain,x86_64-linux
+356759900,D,python313Packages.gymnasium,x86_64-linux
 356759905,F,python313Packages.ha-mcp,aarch64-darwin
 356415821,D,python313Packages.hdf5plugin,aarch64-darwin
 356415882,F,python313Packages.hg-git,aarch64-darwin
@@ -2080,9 +2132,11 @@ id,status,name,system
 356328201,D,python313Packages.kaldi-active-grammar,x86_64-linux
 356416640,F,python313Packages.kbcstorage,aarch64-darwin
 356328154,F,python313Packages.kbcstorage,x86_64-linux
+356759982,D,python313Packages.keras,x86_64-linux
 356416678,F,python313Packages.kmock,aarch64-darwin
 356416710,D,python313Packages.kopf,aarch64-darwin
 356417002,F,python313Packages.ledgerblue,aarch64-darwin
+356760014,D,python313Packages.lerobot,x86_64-linux
 356328348,F,python313Packages.lgpio,x86_64-linux
 356328383,F,python313Packages.libselinux,x86_64-linux
 356416946,F,python313Packages.linode-api,aarch64-darwin
@@ -2092,16 +2146,19 @@ id,status,name,system
 356328628,F,python313Packages.lttng,x86_64-linux
 356417158,D,python313Packages.maestral,aarch64-darwin
 356417285,F,python313Packages.mdtraj,aarch64-darwin
+356328770,F,python313Packages.mdtraj,x86_64-linux
 356417305,F,python313Packages.mergedb,aarch64-darwin
 356328818,F,python313Packages.mergedb,x86_64-linux
 356417317,F,python313Packages.meteoalarmapi,aarch64-darwin
 356328822,F,python313Packages.meteoalarmapi,x86_64-linux
 356417332,F,python313Packages.mflux,aarch64-darwin
+356760082,D,python313Packages.minari,x86_64-linux
 356760087,F,python313Packages.mip,x86_64-linux
 356417370,F,python313Packages.mir-eval,aarch64-darwin
 356328888,F,python313Packages.mir-eval,x86_64-linux
 356417427,F,python313Packages.mkdocs-literate-nav,aarch64-darwin
 356328920,F,python313Packages.mkdocs-literate-nav,x86_64-linux
+356760118,D,python313Packages.mtcnn,x86_64-linux
 356760129,D,python313Packages.multiscale-spatial-image,x86_64-linux
 356418055,F,python313Packages.nest,aarch64-darwin
 356760172,D,python313Packages.nexusformat,aarch64-darwin
@@ -2112,18 +2169,25 @@ id,status,name,system
 356329690,F,python313Packages.nuclear,x86_64-linux
 356418217,F,python313Packages.numba-scipy,aarch64-darwin
 356329767,F,python313Packages.numba-scipy,x86_64-linux
+356760197,D,python313Packages.numpyro,x86_64-linux
+356760200,D,python313Packages.nutpie,x86_64-linux
 356760223,D,python313Packages.openai-agents,aarch64-darwin
+356760227,D,python313Packages.openai-agents,x86_64-linux
 356418351,F,python313Packages.openexr,aarch64-darwin
 356329851,F,python313Packages.openexr,x86_64-linux
+356329860,F,python313Packages.openmm-torch,x86_64-linux
 356418436,F,python313Packages.opentelemetry-instrumentation-botocore,aarch64-darwin
 356329893,F,python313Packages.opentelemetry-instrumentation-botocore,x86_64-linux
 356418459,F,python313Packages.optiland,aarch64-darwin
+356760235,D,python313Packages.optuna-dashboard,x86_64-linux
 356330216,O,python313Packages.osxphotos,x86_64-linux
 356418643,F,python313Packages.otcextensions,aarch64-darwin
 356330097,F,python313Packages.otcextensions,x86_64-linux
 356418548,F,python313Packages.panphon,aarch64-darwin
+356418549,F,python313Packages.panphon,x86_64-linux
 356418707,F,python313Packages.peewee-migrate_1,aarch64-darwin
 356330165,F,python313Packages.peewee-migrate_1,x86_64-linux
+356760258,D,python313Packages.pettingzoo,x86_64-linux
 356760261,F,python313Packages.pex-entysec,x86_64-linux
 356418697,D,python313Packages.pglive,aarch64-darwin
 356330219,D,python313Packages.pglive,x86_64-linux
@@ -2146,6 +2210,7 @@ id,status,name,system
 356331399,F,python313Packages.pyoxipng,x86_64-linux
 356419836,F,python313Packages.pyqtgraph,aarch64-darwin
 356331368,F,python313Packages.pyqtgraph,x86_64-linux
+356331499,F,python313Packages.pyslurm,x86_64-linux
 356420189,F,python313Packages.pytest-selenium,aarch64-darwin
 356331792,F,python313Packages.pytest-selenium,x86_64-linux
 356420380,F,python313Packages.python-redis-lock,aarch64-darwin
@@ -2156,17 +2221,20 @@ id,status,name,system
 356420701,F,python313Packages.rds2py,aarch64-darwin
 356420735,O,python313Packages.refgen-detector,aarch64-darwin
 356332302,O,python313Packages.refgen-detector,x86_64-linux
+356760550,D,python313Packages.retina-face,x86_64-linux
+356760565,D,python313Packages.rlax,x86_64-linux
 356420890,F,python313Packages.rmrl,aarch64-darwin
 356332460,F,python313Packages.rmrl,x86_64-linux
 356332511,D,python313Packages.rpi-lgpio,x86_64-linux
-356421050,F,python313Packages.scalene,aarch64-darwin
 356421201,F,python313Packages.setuptools-odoo,aarch64-darwin
 356332773,F,python313Packages.setuptools-odoo,x86_64-linux
+356760614,D,python313Packages.shimmy,x86_64-linux
 356760611,D,python313Packages.sigimax,aarch64-darwin
 356421253,F,python313Packages.sigrok,aarch64-darwin
 356332822,F,python313Packages.sigrok,x86_64-linux
 356421307,F,python313Packages.silver-platter,aarch64-darwin
 356332882,F,python313Packages.silver-platter,x86_64-linux
+356760626,D,python313Packages.skrl,x86_64-linux
 356760622,D,python313Packages.skytemple-dtef,x86_64-linux
 356760621,F,python313Packages.skytemple-files,x86_64-linux
 356760627,D,python313Packages.skytemple-ssb-debugger,x86_64-linux
@@ -2176,6 +2244,7 @@ id,status,name,system
 356333065,F,python313Packages.sphinx-mdinclude,x86_64-linux
 356421548,D,python313Packages.sphinxcontrib-openapi,aarch64-darwin
 356333109,D,python313Packages.sphinxcontrib-openapi,x86_64-linux
+356760668,D,python313Packages.stable-baselines3,x86_64-linux
 356421714,F,python313Packages.stp,aarch64-darwin
 356760673,D,python313Packages.stytra,x86_64-linux
 356421756,F,python313Packages.subarulink,aarch64-darwin
@@ -2184,16 +2253,22 @@ id,status,name,system
 356333365,F,python313Packages.surepy,x86_64-linux
 356421831,F,python313Packages.swi-tools,aarch64-darwin
 356333377,F,python313Packages.swi-tools,x86_64-linux
+356760685,D,python313Packages.syne-tune,x86_64-linux
 356421878,F,python313Packages.tcxparser,aarch64-darwin
 356333447,F,python313Packages.tcxparser,x86_64-linux
 356421901,F,python313Packages.temporalio,aarch64-darwin
+356333466,F,python313Packages.temporalio,x86_64-linux
+356760690,D,python313Packages.tensorflow-probability,x86_64-linux
+356760713,D,python313Packages.tianshou,x86_64-linux
 356333628,O,python313Packages.tokenspeed-triton,x86_64-linux
 356422170,F,python313Packages.torch-checkpointing,aarch64-darwin
+356760730,D,python313Packages.torchrl,x86_64-linux
 356422538,F,python313Packages.trino,aarch64-darwin
 356422614,D,python313Packages.typer-shell,aarch64-darwin
 356423157,D,python313Packages.uncompyle6,aarch64-darwin
 356334657,D,python313Packages.uncompyle6,x86_64-linux
 356423198,F,python313Packages.valetudo-map-parser,aarch64-darwin
+356760775,D,python313Packages.vmas,x86_64-linux
 356423280,F,python313Packages.vowpalwabbit,aarch64-darwin
 356423319,D,python313Packages.wat,aarch64-darwin
 356334883,D,python313Packages.wat,x86_64-linux
@@ -2230,6 +2305,7 @@ id,status,name,system
 356425779,F,python314Packages.dedupe,aarch64-darwin
 356337593,F,python314Packages.dedupe,x86_64-linux
 356425770,F,python314Packages.deebot-client,aarch64-darwin
+356425718,F,python314Packages.deepspeed,aarch64-darwin
 356425774,F,python314Packages.deid,aarch64-darwin
 356425757,F,python314Packages.desktop-notifier,aarch64-darwin
 356425789,F,python314Packages.devpi-web,aarch64-darwin
@@ -2250,6 +2326,7 @@ id,status,name,system
 356426334,D,python314Packages.enamlx,aarch64-darwin
 356337900,D,python314Packages.enamlx,x86_64-linux
 356426453,D,python314Packages.epitran,aarch64-darwin
+356426375,D,python314Packages.epitran,x86_64-linux
 356426442,F,python314Packages.exiv2,aarch64-darwin
 356426471,D,python314Packages.fabio,aarch64-darwin
 356426480,D,python314Packages.face-recognition,aarch64-darwin
@@ -2268,6 +2345,7 @@ id,status,name,system
 356427102,F,python314Packages.glueviz,aarch64-darwin
 356338586,F,python314Packages.glueviz,x86_64-linux
 356427020,F,python314Packages.google-cloud-aiplatform,aarch64-darwin
+356761228,F,python314Packages.grain,x86_64-linux
 356761246,F,python314Packages.ha-mcp,aarch64-darwin
 356427248,D,python314Packages.hdf5plugin,aarch64-darwin
 356427291,F,python314Packages.hg-git,aarch64-darwin
@@ -2289,6 +2367,7 @@ id,status,name,system
 356340131,F,python314Packages.lttng,x86_64-linux
 356428557,D,python314Packages.maestral,aarch64-darwin
 356428682,F,python314Packages.mdtraj,aarch64-darwin
+356340285,F,python314Packages.mdtraj,x86_64-linux
 356428708,F,python314Packages.mergedb,aarch64-darwin
 356340325,F,python314Packages.mergedb,x86_64-linux
 356428741,F,python314Packages.meteoalarmapi,aarch64-darwin
@@ -2310,8 +2389,10 @@ id,status,name,system
 356429617,F,python314Packages.numba-scipy,aarch64-darwin
 356341226,F,python314Packages.numba-scipy,x86_64-linux
 356761564,D,python314Packages.openai-agents,aarch64-darwin
+356761566,D,python314Packages.openai-agents,x86_64-linux
 356429768,F,python314Packages.openexr,aarch64-darwin
 356341352,F,python314Packages.openexr,x86_64-linux
+356341382,F,python314Packages.openmm-torch,x86_64-linux
 356429856,F,python314Packages.opentelemetry-instrumentation-botocore,aarch64-darwin
 356341451,F,python314Packages.opentelemetry-instrumentation-botocore,x86_64-linux
 356429845,F,python314Packages.optiland,aarch64-darwin
@@ -2319,6 +2400,7 @@ id,status,name,system
 356429934,F,python314Packages.otcextensions,aarch64-darwin
 356341517,F,python314Packages.otcextensions,x86_64-linux
 356429963,F,python314Packages.panphon,aarch64-darwin
+356429962,F,python314Packages.panphon,x86_64-linux
 356430106,F,python314Packages.peewee-migrate_1,aarch64-darwin
 356341665,F,python314Packages.peewee-migrate_1,x86_64-linux
 356761600,F,python314Packages.pex-entysec,x86_64-linux
@@ -2343,6 +2425,7 @@ id,status,name,system
 356342793,F,python314Packages.pyoxipng,x86_64-linux
 356431245,F,python314Packages.pyqtgraph,aarch64-darwin
 356342863,F,python314Packages.pyqtgraph,x86_64-linux
+356342984,F,python314Packages.pyslurm,x86_64-linux
 356431586,F,python314Packages.pytest-selenium,aarch64-darwin
 356343266,F,python314Packages.pytest-selenium,x86_64-linux
 356431794,F,python314Packages.python-redis-lock,aarch64-darwin
@@ -2378,6 +2461,7 @@ id,status,name,system
 356433310,F,python314Packages.tcxparser,aarch64-darwin
 356344964,F,python314Packages.tcxparser,x86_64-linux
 356433308,F,python314Packages.temporalio,aarch64-darwin
+356344955,F,python314Packages.temporalio,x86_64-linux
 356345148,O,python314Packages.tokenspeed-triton,x86_64-linux
 356433541,F,python314Packages.torch-checkpointing,aarch64-darwin
 356433928,F,python314Packages.trino,aarch64-darwin
@@ -2391,7 +2475,6 @@ id,status,name,system
 356762127,D,python314Packages.weblate-schemas,aarch64-darwin
 356434990,F,python314Packages.zc-buildout,aarch64-darwin
 356346644,F,python314Packages.zc-buildout,x86_64-linux
-356762173,F,qbittorrent-enhanced,aarch64-darwin
 356762174,F,qcm,x86_64-linux
 356435093,F,qemu-python-utils,aarch64-darwin
 356435118,F,qmic,aarch64-darwin
@@ -2437,6 +2520,7 @@ id,status,name,system
 356437860,F,sbclPackages.qt-libs,aarch64-darwin
 356350027,F,sbclPackages.qt-libs,x86_64-linux
 356762465,F,scantpaper,x86_64-linux
+356437960,D,scap-security-guide,x86_64-linux
 356438014,D,scorecard,aarch64-darwin
 356350324,F,see-cat,x86_64-linux
 356438108,F,selfci,aarch64-darwin
@@ -2459,6 +2543,7 @@ id,status,name,system
 356438600,F,solana-agave,aarch64-darwin
 356438672,D,spacecookie,aarch64-darwin
 356438675,F,spades,aarch64-darwin
+356351170,F,speech-tools,x86_64-linux
 356438722,F,spglib,aarch64-darwin
 356438770,F,spoofdpi,aarch64-darwin
 356438852,D,spoolman,aarch64-darwin
@@ -2507,6 +2592,7 @@ id,status,name,system
 356440157,F,tests.hardeningFlags-gcc.sfa3StdenvUnsuppDoesntUnsuppSfa1ExecTest,aarch64-darwin
 356440151,F,tests.hardeningFlags-gcc.sfa3explicitDisabledDoesntDisableSfa1ExecTest,aarch64-darwin
 356440145,F,tests.hardeningFlags-gcc.sfa3explicitEnabledProtectsDefLen1ExecTest,aarch64-darwin
+356763641,F,tests.home-assistant-components.openai_conversation,x86_64-linux
 356440264,O,tests.lake.weak-minimax,aarch64-darwin
 356354377,O,tests.lake.weak-minimax,x86_64-linux
 356764145,D,tests.pkg-config.defaultPkgConfigPackages.tests-combined,aarch64-darwin
@@ -2569,7 +2655,6 @@ id,status,name,system
 356444107,F,wxc,aarch64-darwin
 356444198,F,xdriinfo,aarch64-darwin
 356358865,O,xla,x86_64-linux
-356444410,F,xtool,aarch64-darwin
 356359104,F,yap,x86_64-linux
 356444627,F,zabbix-cli,aarch64-darwin
 356359346,F,zabbix-cli,x86_64-linux
@@ -38411,6 +38496,7 @@ id,status,name,system
 356755446,S,home-assistant-custom-components.spook,x86_64-linux
 356301388,S,home-assistant-custom-components.sun2,x86_64-linux
 356755442,S,home-assistant-custom-components.systemair,x86_64-linux
+356755467,S,home-assistant-custom-components.thewatchman,x86_64-linux
 356755454,S,home-assistant-custom-components.tibber_local,x86_64-linux
 356755443,S,home-assistant-custom-components.tuya_local,x86_64-linux
 356301384,S,home-assistant-custom-components.uix,x86_64-linux
@@ -41415,6 +41501,7 @@ id,status,name,system
 356304605,S,kafka-delta-ingest,x86_64-linux
 356396681,S,kafkactl,aarch64-darwin
 356303166,S,kafkactl,x86_64-linux
+356755663,S,kagen,aarch64-darwin
 356755661,S,kagen,x86_64-linux
 356396679,S,kaggle,aarch64-darwin
 356303186,S,kaggle,x86_64-linux
@@ -41523,6 +41610,7 @@ id,status,name,system
 356303220,S,kamid,x86_64-linux
 356396735,S,kamilalisp,aarch64-darwin
 356303218,S,kamilalisp,x86_64-linux
+356755670,S,kaminpar,aarch64-darwin
 356755671,S,kaminpar,x86_64-linux
 356303228,S,kamp,x86_64-linux
 356396752,S,kana,aarch64-darwin
@@ -42820,6 +42908,7 @@ id,status,name,system
 356304191,S,kops_1_35,x86_64-linux
 356397215,S,kops_1_36,aarch64-darwin
 356304184,S,kops_1_36,x86_64-linux
+356397214,S,kopuz,aarch64-darwin
 356304185,S,kopuz,x86_64-linux
 356397219,S,kor,aarch64-darwin
 356304188,S,kor,x86_64-linux
@@ -78107,6 +78196,7 @@ id,status,name,system
 356759623,S,python313Packages.beets-minimal,aarch64-darwin
 356759611,S,python313Packages.beets-minimal,x86_64-linux
 356759628,S,python313Packages.beets-ytimport,aarch64-darwin
+356759615,S,python313Packages.beets-ytimport,x86_64-linux
 356759645,S,python313Packages.beets,aarch64-darwin
 356759620,S,python313Packages.beets,x86_64-linux
 356413408,S,python313Packages.before-after,aarch64-darwin
@@ -83504,6 +83594,7 @@ id,status,name,system
 356327813,S,python313Packages.i2csense,x86_64-linux
 356416191,S,python313Packages.i3-py,aarch64-darwin
 356327690,S,python313Packages.i3-py,x86_64-linux
+356759933,S,python313Packages.i3ipc,aarch64-darwin
 356759932,S,python313Packages.i3ipc,x86_64-linux
 356416200,S,python313Packages.iamdata,aarch64-darwin
 356327719,S,python313Packages.iamdata,x86_64-linux
@@ -93001,6 +93092,7 @@ id,status,name,system
 356332668,S,python313Packages.scalar-fastapi,x86_64-linux
 356421055,S,python313Packages.scalecodec,aarch64-darwin
 356332646,S,python313Packages.scalecodec,x86_64-linux
+356421050,S,python313Packages.scalene,aarch64-darwin
 356332644,S,python313Packages.scalene,x86_64-linux
 356421049,S,python313Packages.scales,aarch64-darwin
 356332608,S,python313Packages.scales,x86_64-linux
@@ -101086,6 +101178,7 @@ id,status,name,system
 356336767,S,python314Packages.choreographer,x86_64-linux
 356425212,S,python314Packages.chroma-hnswlib,aarch64-darwin
 356336768,S,python314Packages.chroma-hnswlib,x86_64-linux
+356761035,S,python314Packages.chromadb,aarch64-darwin
 356761034,S,python314Packages.chromadb,x86_64-linux
 356425194,S,python314Packages.ci-info,aarch64-darwin
 356336770,S,python314Packages.ci-info,x86_64-linux
@@ -103345,6 +103438,7 @@ id,status,name,system
 356337929,S,python314Packages.envs,x86_64-linux
 356426364,S,python314Packages.enzyme,aarch64-darwin
 356337930,S,python314Packages.enzyme,x86_64-linux
+356761131,S,python314Packages.epaper-dithering,aarch64-darwin
 356761130,S,python314Packages.epaper-dithering,x86_64-linux
 356426423,S,python314Packages.epc,aarch64-darwin
 356337960,S,python314Packages.epc,x86_64-linux
@@ -106823,6 +106917,7 @@ id,status,name,system
 356339751,S,python314Packages.langchain-aws,x86_64-linux
 356428204,S,python314Packages.langchain-azure-dynamic-sessions,aarch64-darwin
 356339740,S,python314Packages.langchain-azure-dynamic-sessions,x86_64-linux
+356761337,S,python314Packages.langchain-chroma,aarch64-darwin
 356761338,S,python314Packages.langchain-chroma,x86_64-linux
 356428144,S,python314Packages.langchain-classic,aarch64-darwin
 356339744,S,python314Packages.langchain-classic,x86_64-linux
@@ -107316,6 +107411,7 @@ id,status,name,system
 356339990,S,python314Packages.llama-index-readers-txtai,x86_64-linux
 356428394,S,python314Packages.llama-index-readers-weather,aarch64-darwin
 356339995,S,python314Packages.llama-index-readers-weather,x86_64-linux
+356761394,S,python314Packages.llama-index-vector-stores-chroma,aarch64-darwin
 356761393,S,python314Packages.llama-index-vector-stores-chroma,x86_64-linux
 356428402,S,python314Packages.llama-index-vector-stores-faiss,aarch64-darwin
 356339993,S,python314Packages.llama-index-vector-stores-faiss,x86_64-linux
@@ -109455,6 +109551,7 @@ id,status,name,system
 356761509,S,python314Packages.neuralfoil,x86_64-linux
 356429612,S,python314Packages.neurio,aarch64-darwin
 356341102,S,python314Packages.neurio,x86_64-linux
+356761514,S,python314Packages.neurokit2,aarch64-darwin
 356761511,S,python314Packages.neurokit2,x86_64-linux
 356429494,S,python314Packages.newick,aarch64-darwin
 356341085,S,python314Packages.newick,x86_64-linux
@@ -111395,6 +111492,7 @@ id,status,name,system
 356342100,S,python314Packages.py-nymta,x86_64-linux
 356430488,S,python314Packages.py-ocsf-models,aarch64-darwin
 356342101,S,python314Packages.py-ocsf-models,x86_64-linux
+356761700,S,python314Packages.py-opendisplay,aarch64-darwin
 356761669,S,python314Packages.py-opendisplay,x86_64-linux
 356430490,S,python314Packages.py-opensonic,aarch64-darwin
 356342103,S,python314Packages.py-opensonic,x86_64-linux
@@ -121511,6 +121609,7 @@ id,status,name,system
 356435548,S,redlib,aarch64-darwin
 356347435,S,redlib,x86_64-linux
 356762247,S,redlist,aarch64-darwin
+356762246,S,redlist,x86_64-linux
 356348097,S,redmine,x86_64-linux
 356347408,S,rednotebook,x86_64-linux
 356347418,S,redo-apenwarr,x86_64-linux
@@ -121623,6 +121722,7 @@ id,status,name,system
 356347472,S,remarkable-mouse,x86_64-linux
 356435585,S,remarshal,aarch64-darwin
 356347471,S,remarshal,x86_64-linux
+356762297,S,rembg,aarch64-darwin
 356762277,S,rembg,x86_64-linux
 356435587,S,remctl,aarch64-darwin
 356347473,S,remctl,x86_64-linux
@@ -126833,6 +126933,7 @@ id,status,name,system
 356350269,S,seabird,x86_64-linux
 356350270,S,seafile-client,x86_64-linux
 356350271,S,seafile-shared,x86_64-linux
+356762486,S,seagoat,aarch64-darwin
 356762484,S,seagoat,x86_64-linux
 356350303,S,seahorse,x86_64-linux
 356438062,S,sealcurses,aarch64-darwin
@@ -129187,6 +129288,7 @@ id,status,name,system
 356762675,S,summoning-pixel-dungeon,aarch64-darwin
 356351829,S,summoning-pixel-dungeon,x86_64-linux
 356762664,S,sumo,x86_64-linux
+356762665,S,sumorobot-manager,aarch64-darwin
 356762666,S,sumorobot-manager,x86_64-linux
 356439088,S,sums,aarch64-darwin
 356351681,S,sums,x86_64-linux
@@ -130764,6 +130866,7 @@ id,status,name,system
 356352577,S,testdisk-qt,x86_64-linux
 356439782,S,testdisk,aarch64-darwin
 356352575,S,testdisk,x86_64-linux
+356764677,S,tested,x86_64-linux
 356439785,S,testkube,aarch64-darwin
 356352611,S,testkube,x86_64-linux
 356439784,S,testlib,aarch64-darwin
@@ -136356,6 +136459,7 @@ id,status,name,system
 356356191,S,unar,x86_64-linux
 356764321,S,unblob,aarch64-darwin
 356764287,S,unblob,x86_64-linux
+356764300,S,unbook,x86_64-linux
 356356202,S,unbound-full,x86_64-linux
 356356209,S,unbound-with-systemd,x86_64-linux
 356441866,S,unbound,aarch64-darwin
@@ -141172,6 +141276,7 @@ id,status,name,system
 356359047,S,xtitle,x86_64-linux
 356444366,S,xtl,aarch64-darwin
 356359021,S,xtl,x86_64-linux
+356444410,S,xtool,aarch64-darwin
 356359073,S,xtool,x86_64-linux
 356359029,S,xtrace,x86_64-linux
 356444368,S,xtrans,aarch64-darwin
