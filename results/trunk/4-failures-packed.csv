@@ -604,6 +604,7 @@ insulator2,357021806,357021779,,
 interactive-html-bom-inti-cmnb,357399778,357399772,,
 ios-webkit-debug-proxy,357021833,357021837,,
 ipfs-cluster,357021960,357021958,,357021959
+irori-unwrapped,357788313,,,
 irrd,357022324,357022335,,
 jarl,,,,357022380
 jasterix,,,,357022396
@@ -843,7 +844,7 @@ ocamlPackages.ecaml,,,,357047995
 ocamlPackages.janeStreet.ecaml,,,,357048683
 ocamlPackages.janeStreet.janestreet_cpuid,,357048769,,357048746
 ocamlPackages.janestreet_cpuid,,357049068,,357049064
-ocamlPackages.lambdapi,,,,357668795
+ocamlPackages.lambdapi,,,,357789444
 ocamlPackages.llvm,,,,357049248
 ocamlPackages.owl,,,,357049966
 ocamlPackages.stog,,,,357050772
@@ -852,7 +853,7 @@ ocamlPackages_latest.ecaml,,,,357052037
 ocamlPackages_latest.janeStreet.ecaml,,,,357052727
 ocamlPackages_latest.janeStreet.janestreet_cpuid,,357052781,,357052778
 ocamlPackages_latest.janestreet_cpuid,,357053104,,357053099
-ocamlPackages_latest.lambdapi,,,,357669178
+ocamlPackages_latest.lambdapi,,,,357789459
 ocamlPackages_latest.llvm,,,,357053287
 ocamlPackages_latest.owl,,,,357054058
 ocamlPackages_latest.stog,,,,357054792
@@ -902,7 +903,6 @@ pkgit,,,,357072768
 pkgsRocm.ieda,357769839,,,
 pkgsRocm.migrate,357625978,,,
 pkgsRocm.python3Packages.causal-conv1d,357769897,,,
-pkgsRocm.python3Packages.distrax,357769927,,,
 pkgsRocm.python3Packages.executorch,357769980,,,
 pkgsRocm.python3Packages.firedrake,357626170,,,
 pkgsRocm.python3Packages.gdcm,357626128,,,
@@ -1141,7 +1141,6 @@ python314Packages.swi-tools,357139882,357139881,,357139880
 python314Packages.tcxparser,357140075,357140076,,357140074
 python314Packages.tololib,,357140646,,
 python314Packages.torch-checkpointing,,,,357140693
-python314Packages.torchrl,357770500,357770501,,
 python314Packages.tstr,357142061,357142063,,357142060
 python314Packages.valetudo-map-parser,,,,357143951
 python314Packages.vowpalwabbit,,,,357144205
@@ -1254,7 +1253,7 @@ tpm2-totp,,,,357168474
 tpnote,,357168484,,
 tracel-cli,,357168516,,
 tracexec,,357168517,,
-trayscale,,,,357567922
+trayscale,,,,357789775
 ts-warp,,,,357169929
 ttt,,,,357788754
 tuir,357170141,357170156,,357170275
