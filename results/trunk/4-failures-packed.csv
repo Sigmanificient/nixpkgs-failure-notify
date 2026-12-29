@@ -18,7 +18,6 @@ altdns,358183505,358183504,,358183503
 alvr,358700838,358700839,,
 amnezia-vpn-bin,358183625,,,
 amp,358183641,358183640,,
-anki,358700886,358700870,,
 anomaly-hex,,358700883,,
 anytype-cli,358184016,358184017,,
 apacheHttpdPackages.mod_tile,358184133,358184097,,
@@ -70,7 +69,6 @@ bettercap,,,,358188017
 bibletime,358701209,358701202,,
 bicep,,,,358697510
 bkt,358188375,358188373,,358188374
-blink-qt,,358701249,,
 blint,,,,358188486
 bochs,,,,358188669
 boofuzz,358816866,358816865,,358816869
@@ -151,7 +149,6 @@ deluge-2_x,358198021,358198023,,
 deluge-gtk,358198034,358198027,,
 deluge,358198020,358198022,,
 deluged,358198041,358198026,,358198025
-dep-scan,358198063,358198060,,358198064
 depot-cli,,358198073,,
 depthcharge-tools,358198137,358198108,,
 devede,358701926,358701929,,
@@ -335,7 +332,7 @@ haskellPackages.memzero,,,,358228094
 haskellPackages.minici,,,,358228275
 haskellPackages.nettle,358229100,358229113,,358229072
 haskellPackages.network-can,,,,358229112
-haskellPackages.nix-serve-ng,,358229855,,358229675
+haskellPackages.nix-serve-ng,,,,358229675
 haskellPackages.om-time,,,,358229598
 haskellPackages.openal-ffi,,,,358229644
 haskellPackages.ox-arrays,,,,358229864
@@ -455,6 +452,7 @@ keeper-commander,358246173,358246147,,358692030
 keeperrl,358704526,,,
 kener,358246149,358246146,,358246148
 key,,,,358246270
+ki-ng,358916986,358916988,,
 kime,,358704569,,
 kmon,358246528,358246527,,
 kmonad,,,,358246532
@@ -687,17 +685,16 @@ linuxPackages_zen.rtl8821cu,358254927,,,
 linuxPackages_zen.system76-acpi,358254939,,,
 linuxPackages_zen.tsme-test,358254949,,,
 linuxPackages_zen.vmm_clock,358254964,,,
-lixPackageSets.git.nix-du,358255191,358255171,,358255159
-lixPackageSets.git.nix-serve-ng,358255326,358255177,,358255174
-lixPackageSets.latest.nix-du,358255217,358255216,,358255215
-lixPackageSets.latest.nix-serve-ng,358255234,358255229,,358255230
-lixPackageSets.lix_2_95.nix-du,358255276,358255272,,358255280
-lixPackageSets.lix_2_95.nix-serve-ng,,358255287,,358255284
-lixPackageSets.lix_2_96.nix-du,358255324,358255334,,358255321
-lixPackageSets.lix_2_96.nix-serve-ng,358255343,358255340,,358255341
-lixPackageSets.stable.nix-du,358255386,358255383,,358255382
-lixPackageSets.stable.nix-serve-ng,,358255421,,358255466
-lixStatic,358256606,358256777,,
+lixPackageSets.git.nix-du,,,,358255159
+lixPackageSets.git.nix-serve-ng,,,,358255174
+lixPackageSets.latest.nix-du,,,,358255215
+lixPackageSets.latest.nix-serve-ng,,,,358255230
+lixPackageSets.lix_2_95.nix-du,,,,358255280
+lixPackageSets.lix_2_95.nix-serve-ng,,,,358255284
+lixPackageSets.lix_2_96.nix-du,,,,358255321
+lixPackageSets.lix_2_96.nix-serve-ng,,,,358255341
+lixPackageSets.stable.nix-du,,,,358255382
+lixPackageSets.stable.nix-serve-ng,,,,358255466
 llama-cpp-vulkan,358255444,358255442,,358255443
 lldb,,,,358255468
 llvmPackages.lldb,,,,358255612
@@ -705,6 +702,7 @@ llvmPackages_23.lldb,,,,358256261
 lngen,358256329,358256327,,358256325
 localproxy,,,,358256359
 log4brains,358256407,358256406,,358256438
+logdy,358817112,358817113,,358817111
 logseq-og,358705239,358705252,,358256447
 logseq,358705238,358705253,,358256479
 lon,,,,358256700
@@ -798,7 +796,7 @@ ngadmin,,,,358266192
 nilaway,358266300,358266299,,358266298
 nitrokey-app2,358706033,358706031,,
 nix-du,358266452,358266451,,358266450
-nix-serve-ng,,358266689,,358266602
+nix-serve-ng,,,,358266602
 nix-weather,358266617,358266615,,358266613
 nixel,,,,358266671
 nmstate,,,,358267343
@@ -814,6 +812,7 @@ ntp,,,,358267924
 nvidia-mig-parted,,,,358268128
 nvmet-cli,358268158,358268157,,
 obitools3,358268326,358268322,,
+obscura,,,,358817160
 ocamlPackages.class_group_vdf,,,,358268979
 ocamlPackages.ecaml,,,,358269435
 ocamlPackages.janeStreet.ecaml,,,,358270134
@@ -1000,7 +999,6 @@ protobuf_32,,,,358297790
 proton-vpn,358707296,358707274,,
 proxelar,,,,358297966
 prqlc,358298009,358298008,,358298007
-prusa-slicer,,358707313,,358707286
 pspy,,,,358298095
 puddletag,358298186,358298185,,358298198
 pulumiPackages.pulumi-azure-native,,,,358298246
@@ -1157,7 +1155,6 @@ python314Packages.here-routing,358309419,358309415,,358309416
 python314Packages.here-transit,358309423,358309421,,358309420
 python314Packages.hg-git,358309457,358309456,,358309454
 python314Packages.hickle,358309464,358309463,,358694873
-python314Packages.hid-parser,358309470,358309469,,358309468
 python314Packages.hikari,358309502,358309501,,358309499
 python314Packages.httpsig,358309745,358309744,,358309743
 python314Packages.hydrogram,358310424,358310425,,358310419
@@ -1516,7 +1513,6 @@ python315Packages.graph-tool,,,,358814185
 python315Packages.hdf5plugin,358337925,358337927,,358337921
 python315Packages.headerparser,358337935,358337938,,358337931
 python315Packages.hg-git,358338009,358337991,,358337989
-python315Packages.hid-parser,358338000,358337999,,358337997
 python315Packages.httpsig,358338180,358338178,,358338179
 python315Packages.hydrogram,358338786,358338790,,358338785
 python315Packages.ibm-cloud-sdk-core,358338846,358338842,,358338850
@@ -1745,7 +1741,6 @@ rare-regex,,,,358353732
 rarezip,,,,358353734
 ratpoints,,358353804,,
 rdpgw,,,,358708539
-rea,358695690,358695689,,358695691
 reaction-plugins.reaction-plugin-ipset,358353987,358353986,,
 reevr,,,,358354256
 remake,,,,358354371
